@@ -1,0 +1,355 @@
+{
+  "@@locale": "ur",
+  "appName": "بجلی حساب",
+  "appTagline": "اپنا بل سمجھیں، پہلے سے۔",
+  "langEnglish": "English",
+  "langUrdu": "اردو",
+  "btnContinue": "آگے بڑھیں",
+  "btnSave": "محفوظ کریں",
+  "btnCancel": "منسوخ",
+  "btnEdit": "ترمیم",
+  "btnDelete": "حذف کریں",
+  "btnDone": "مکمل",
+  "btnSkip": "چھوڑیں",
+  "btnNext": "اگلا",
+  "btnAddMeter": "میٹر شامل کریں",
+  "btnAddReading": "ریڈنگ شامل کریں",
+  "btnSignIn": "سائن ان",
+  "btnCreateAccount": "اکاؤنٹ بنائیں",
+  "btnSignOut": "سائن آوٹ",
+  "btnLinkAccount": "ڈیٹا محفوظ کریں",
+  "splashLoading": "لوڈ ہو رہا ہے...",
+  "langSelectTitle": "زبان منتخب کریں",
+  "langSelectSubtitle": "آپ بعد میں سیٹنگز میں تبدیل کر سکتے ہیں",
+  "introTitle1": "بل آنے سے پہلے جانیں",
+  "introSubtitle1": "میٹر ریڈنگ درج کریں اور فوری تخمینی بل دیکھیں۔",
+  "introTitle2": "محفوظ زون میں رہیں",
+  "introSubtitle2": "دیکھیں کہ ٹیرف بڑھنے سے پہلے کتنے یونٹ باقی ہیں۔",
+  "introTitle3": "ہر ماہ ٹریک کریں",
+  "introSubtitle3": "استعمال کی تاریخ دیکھیں اور رجحانات کو پہچانیں۔",
+  "setupMetersTitle": "آپ کے کتنے میٹر ہیں؟",
+  "setupMetersSubtitle": "آپ بعد میں مزید شامل کر سکتے ہیں۔",
+  "meter1": "۱ میٹر",
+  "meter2": "۲ میٹر",
+  "meter3Plus": "۳ یا زیادہ",
+  "addMeterTitle": "میٹر سیٹ کریں",
+  "meterName": "میٹر کا نام",
+  "meterNameHint": "مثلاً: گھر، دکان، دفتر",
+  "meterType": "میٹر کی قسم",
+  "meterTypeHome": "گھر",
+  "meterTypeShop": "دکان",
+  "meterTypeOffice": "دفتر",
+  "meterTypeCustom": "کسٹم",
+  "selectDisco": "اپنا DISCO منتخب کریں",
+  "discoHint": "آپ کی بجلی تقسیم کمپنی",
+  "selectCategory": "صارف کیٹیگری",
+  "categoryLifeline": "لائف لائن (۱۰۰ یونٹ تک)",
+  "categoryProtected": "پروٹیکٹڈ (۲۰۰ یونٹ تک)",
+  "categoryNonProtected": "غیر محفوظ (۲۰۰ سے زیادہ)",
+  "categoryHelp": "یقین نہیں؟ شہروں کے زیادہ تر گھر پروٹیکٹڈ ہیں۔",
+  "billingCycleDay": "بلنگ سائیکل شروع ہونے کا دن",
+  "billingCycleDayHint": "مہینے کا وہ دن جب سائیکل شروع ہوتا ہے",
+  "firstReadingTitle": "موجودہ ریڈنگ درج کریں",
+  "firstReadingSubtitle": "یہ وہ نمبر ہے جو ابھی آپ کے فزیکل میٹر پر دکھ رہا ہے۔",
+  "currentReading": "موجودہ ریڈنگ",
+  "previousReading": "پچھلی ریڈنگ",
+  "readingDate": "ریڈنگ کی تاریخ",
+  "readingUnit": "kWh (یونٹ)",
+  "readingHint": "میٹر ریڈنگ درج کریں",
+  "previousReadingHelp": "پچھلے بل یا گزشتہ مہینے کی ریڈنگ سے",
+  "homeTitle": "بجلی حساب",
+  "homeGreeting": "خوش آمدید",
+  "cycleProgress": "سائیکل کا دن {elapsed} از {total}",
+  "@cycleProgress": {
+    "placeholders": {
+      "elapsed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "daysRemaining": "{days} دن باقی",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "noReadingYet": "اس سائیکل میں ابھی کوئی ریڈنگ نہیں",
+  "addFirstReading": "پہلی ریڈنگ شامل کریں",
+  "unitsUsedSoFar": "اب تک {units} یونٹ استعمال",
+  "@unitsUsedSoFar": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "costSoFar": "≈ اب تک {amount}",
+  "@costSoFar": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingProtected": "{tier} رہنے کے لیے {units} یونٹ باقی",
+  "@remainingProtected": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      },
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "crossedTier": "آپ اس ماہ {tier} زمرے میں آ گئے ہیں",
+  "@crossedTier": {
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "projectionLine": "روزانہ اوسط {rate} یونٹ → ماہ کے آخر تک تخمیناً {units} یونٹ",
+  "@projectionLine": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "projectedBill": "تخمینی بل: ≈ {amount}",
+  "@projectedBill": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "disclaimer": "یہ ایک اندازہ ہے۔ اصل بل FPA، ٹیکس اور DISCO چارجز کی وجہ سے مختلف ہو سکتا ہے۔",
+  "disclaimerUrdu": "Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.",
+  "statusGreen": "محفوظ",
+  "statusOrange": "حد قریب ہے",
+  "statusRed": "حد عبور",
+  "tierLifeline": "لائف لائن",
+  "tierProtected": "پروٹیکٹڈ",
+  "tierNonProtected": "غیر محفوظ",
+  "addReadingTitle": "نئی ریڈنگ شامل کریں",
+  "addReadingSubtitle": "اپنے میٹر پر دکھائی گئی ریڈنگ درج کریں",
+  "previousReadingLabel": "پچھلی: {value} یونٹ - {date}",
+  "@previousReadingLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rolloverTitle": "میٹر تبدیل یا رول اوور؟",
+  "rolloverMessage": "نئی ریڈنگ ({current}) پچھلی ریڈنگ ({previous}) سے کم ہے۔ کیا میٹر تبدیل کیا گیا ہے؟",
+  "@rolloverMessage": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "String"
+      }
+    }
+  },
+  "rolloverConfirm": "ہاں، میٹر تبدیل ہوا",
+  "rolloverCancel": "واپس جائیں اور درست کریں",
+  "confirmTitle": "ریڈنگ تصدیق شدہ",
+  "unitsConsumed": "{units} یونٹ استعمال",
+  "@unitsConsumed": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "liveCost": "≈ اس سائیکل میں اب تک {amount}",
+  "@liveCost": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "meterDetailTitle": "میٹر کی تفصیل",
+  "cycleStats": "اس سائیکل میں",
+  "historySection": "پچھلی ریڈنگز",
+  "billBreakdownTitle": "بل کی تفصیل",
+  "energyCharge": "توانائی چارج",
+  "fixedCharge": "ماہانہ مقررہ چارج",
+  "fpaCharge": "ایندھن قیمت ایڈجسٹمنٹ (FPA)",
+  "qtaCharge": "سہ ماہی ٹیرف ایڈجسٹمنٹ (QTA)",
+  "gstCharge": "GST ({percent}%)",
+  "@gstCharge": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "totalBill": "تخمینی کل رقم",
+  "slabLabel": "سلیب {min}–{max} یونٹ",
+  "@slabLabel": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ratePerUnit": "@ روپے {rate}/یونٹ",
+  "@ratePerUnit": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "historyTitle": "تاریخ",
+  "chartTitle": "استعمال کا چارٹ",
+  "last6Months": "6 ماہ",
+  "last12Months": "12 ماہ",
+  "comparisonTitle": "بل موازنہ",
+  "thisMonth": "اس ماہ",
+  "lastMonth": "گزشتہ ماہ",
+  "sameMonthLastYear": "پچھلے سال اسی ماہ",
+  "yearlyTitle": "سالانہ خلاصہ",
+  "totalUnits": "کل یونٹ",
+  "totalSpend": "کل خرچ",
+  "avgMonthly": "ماہانہ اوسط",
+  "applianceTitle": "آلات کیلکولیٹر",
+  "applianceName": "آلہ",
+  "applianceWattage": "واٹیج (W)",
+  "applianceDailyHours": "روزانہ استعمال (گھنٹے)",
+  "applianceMonthlyUnits": "ماہانہ یونٹ",
+  "applianceMonthlyCost": "ماہانہ خرچ",
+  "addAppliance": "آلہ شامل کریں",
+  "notificationsTitle": "اطلاعات",
+  "noNotifications": "ابھی کوئی اطلاع نہیں",
+  "markAllRead": "سب پڑھا نشان کریں",
+  "settingsTitle": "سیٹنگز",
+  "settingsTheme": "تھیم",
+  "settingsThemeLight": "لائٹ",
+  "settingsThemeDark": "ڈارک",
+  "settingsThemeSystem": "سسٹم ڈیفالٹ",
+  "settingsLanguage": "زبان",
+  "settingsNotifications": "اطلاعات",
+  "settingsNotificationsOn": "فعال",
+  "settingsNotificationsOff": "غیر فعال",
+  "settingsDisco": "میرا DISCO",
+  "settingsAccount": "اکاؤنٹ",
+  "settingsManageMeters": "میٹر منظم کریں",
+  "settingsTariffInfo": "ٹیرف معلومات",
+  "settingsExport": "ڈیٹا ایکسپورٹ",
+  "settingsAbout": "معلومات اور مدد",
+  "settingsPrivacy": "ڈیٹا اور پرائیویسی",
+  "accountTitle": "آپ کا اکاؤنٹ",
+  "accountGuest": "مہمان اکاؤنٹ",
+  "accountGuestDesc": "آپ کا ڈیٹا اس سیشن میں محفوظ ہے۔ سائن ان کریں تاکہ دوبارہ انسٹال پر بھی محفوظ رہے۔",
+  "accountLinked": "اکاؤنٹ لنک شدہ",
+  "accountEmail": "ای میل",
+  "accountGoogle": "گوگل سے جاری رکھیں",
+  "accountEmailSignIn": "ای میل سے سائن ان",
+  "accountWhySignIn": "سائن ان کیوں؟",
+  "accountWhySignInDesc": "سائن ان کرنے سے آپ کی ریڈنگ تاریخ مستقل اکاؤنٹ سے جڑ جاتی ہے۔ فون تبدیل ہو یا ایپ دوبارہ انسٹال ہو، ڈیٹا محفوظ رہتا ہے۔",
+  "accountLinkSuccess": "اکاؤنٹ محفوظ! آپ کا ڈیٹا اب محفوظ ہے۔",
+  "manageMetersTitle": "میٹر منظم کریں",
+  "archiveMeter": "میٹر آرکائیو کریں",
+  "archivedMeters": "آرکائیو میٹر",
+  "restoreMeter": "بحال کریں",
+  "deleteMeterPermanent": "مستقل حذف کریں",
+  "deleteMeterWarning": "اس سے یہ میٹر اور اس کی تمام تاریخ مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔",
+  "tariffInfoTitle": "بجلی کا بل سمجھیں",
+  "tariffInfoLifelineTitle": "لائف لائن کیٹیگری",
+  "tariffInfoLifelineDesc": "جو صارفین ماہانہ ۱۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں سب سے کم سبسیڈی والی شرح ملتی ہے۔",
+  "tariffInfoProtectedTitle": "پروٹیکٹڈ کیٹیگری",
+  "tariffInfoProtectedDesc": "جو صارفین ماہانہ ۲۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں محفوظ (سبسیڈی) شرحیں ملتی ہیں۔ ۲۰۰ سے زیادہ ہونے پر پورا بل غیر محفوظ شرح پر آتا ہے۔",
+  "tariffInfoNonProtTitle": "غیر محفوظ کیٹیگری",
+  "tariffInfoNonProtDesc": "جو صارفین ماہانہ ۲۰۰ سے زیادہ یونٹ استعمال کرتے ہیں وہ مکمل تجارتی شرح ادا کرتے ہیں — جو کافی زیادہ ہو سکتی ہے۔",
+  "tariffInfoFpaTitle": "ایندھن قیمت ایڈجسٹمنٹ (FPA)",
+  "tariffInfoFpaDesc": "ہر ماہ آپ کا DISCO بجلی پیدا کرنے کے ایندھن کی لاگت کی بنیاد پر یہ رقم وصول کرتا ہے۔ ہر ماہ تبدیل ہو سکتی ہے۔",
+  "tariffInfoQtaTitle": "سہ ماہی ٹیرف ایڈجسٹمنٹ (QTA)",
+  "tariffInfoQtaDesc": "NEPRA ہر تین ماہ میں بجلی پیدا کرنے کی لاگت میں تبدیلی کے مطابق یہ ایڈجسٹمنٹ کرتا ہے۔",
+  "tariffInfoTaxTitle": "GST اور دیگر ٹیکس",
+  "tariffInfoTaxDesc": "توانائی چارج پر ۱۸ فیصد GST لگتا ہے۔ دیگر لیویز بھی اصل بل پر ہو سکتی ہیں۔",
+  "tariffInfoFixedTitle": "ماہانہ مقررہ چارج",
+  "tariffInfoFixedDesc": "یہ رقم ہر ماہ وصول کی جاتی ہے چاہے بجلی کتنی بھی استعمال ہو۔",
+  "exportTitle": "ڈیٹا ایکسپورٹ",
+  "exportPdf": "PDF میں ایکسپورٹ",
+  "exportExcel": "Excel میں ایکسپورٹ",
+  "exportComingSoon": "ایکسپورٹ سہولت اگلے اپڈیٹ میں آئے گی۔",
+  "aboutTitle": "معلومات اور مدد",
+  "aboutVersion": "ورژن {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutHowToRead": "فزیکل میٹر کیسے پڑھیں",
+  "aboutHowToReadDesc": "آپ کے بجلی کے میٹر پر ۵ یا ۶ ہندسوں کا نمبر دکھتا ہے۔ وہ نمبر لکھیں (اعشاریہ کے بعد والے ہندسے چھوڑ دیں)۔ یہ آپ کی موجودہ ریڈنگ kWh (یونٹ) میں ہے۔",
+  "aboutFaq": "اکثر پوچھے گئے سوالات",
+  "faqQ1": "میرا تخمینی بل اصل بل سے مختلف کیوں ہے؟",
+  "faqA1": "اصل بل میں FPA، QTA، ٹیکس اور دیگر DISCO چارجز شامل ہوتے ہیں جو ہر ماہ مختلف ہوتے ہیں۔",
+  "faqQ2": "پروٹیکٹڈ اور غیر محفوظ میں فرق کیا ہے؟",
+  "faqA2": "اگر آپ ماہانہ ۲۰۰ یونٹ یا کم استعمال کریں تو آپ سبسیڈی والی پروٹیکٹڈ شرحیں پاتے ہیں۔ ۲۰۰ سے اوپر جانے پر مکمل غیر محفوظ شرح لگتی ہے۔",
+  "faqQ3": "کیا میں ایک سے زیادہ میٹر ٹریک کر سکتا ہوں؟",
+  "faqA3": "جی ہاں۔ گھر، دکان، دفتر یا کرایے — ہر کنیکشن کے لیے الگ میٹر شامل کریں۔",
+  "privacyTitle": "ڈیٹا اور پرائیویسی",
+  "privacyDesc": "بجلی حساب آپ کی میٹر ریڈنگز اور بل کا تخمینہ Firebase Firestore میں محفوظ رکھتا ہے۔ کوئی اور آپ کا ڈیٹا نہیں دیکھ سکتا۔",
+  "privacyWhatStored": "ہم کیا محفوظ کرتے ہیں",
+  "privacyWhatStoredDesc": "میٹر کے نام، ریڈنگز، تخمینی بل اور ترجیحات۔ اصل بل یا ادائیگی کی معلومات محفوظ نہیں کی جاتیں۔",
+  "privacyDeleteAccount": "میرا اکاؤنٹ اور ڈیٹا حذف کریں",
+  "privacyDeleteConfirm": "سب کچھ حذف کریں",
+  "privacyDeleteWarning": "اس سے آپ کا اکاؤنٹ اور تمام میٹر تاریخ ہمارے سرورز سے مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔",
+  "errorGeneric": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔",
+  "errorNoInternet": "انٹرنیٹ کنیکشن نہیں",
+  "errorNoInternetDesc": "بجلی حساب کو آپ کا تازہ Firestore ڈیٹا لوڈ اور محفوظ کرنے کے لیے انٹرنیٹ چاہیے۔ کنیکشن چیک کر کے دوبارہ کوشش کریں۔",
+  "errorInvalidReading": "براہ کرم درست ریڈنگ نمبر درج کریں۔",
+  "errorReadingTooLow": "ریڈنگ پچھلی ریڈنگ سے کم نہیں ہو سکتی۔",
+  "errorDuplicateReading": "اس تاریخ کی ریڈنگ پہلے سے موجود ہے۔ کیا آپ اسے تبدیل کرنا چاہتے ہیں؟",
+  "errorAccountAlreadyLinked": "یہ اکاؤنٹ پہلے سے کسی اور بجلی حساب پروفائل سے جڑا ہوا ہے۔",
+  "errorEmailInUse": "یہ ای میل پہلے سے رجسٹرڈ ہے۔ براہ کرم سائن ان کریں۔",
+  "errorWeakPassword": "پاس ورڈ کم از کم ۶ حروف کا ہونا چاہیے۔",
+  "errorInvalidEmail": "براہ کرم درست ای میل درج کریں۔",
+  "signInPromptTitle": "اپنا ڈیٹا محفوظ کریں",
+  "signInPromptBody": "آپ نے {count} ریڈنگز درج کی ہیں۔ سائن ان کریں تاکہ دوبارہ انسٹال پر بھی محفوظ رہیں۔",
+  "@signInPromptBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signInPromptAction": "میرا ڈیٹا محفوظ کریں",
+  "signInPromptDismiss": "ابھی نہیں",
+  "offlineBanner": "آف لائن — کیشڈ ڈیٹا دکھایا جا رہا ہے",
+  "ratesLastUpdated": "شرحیں آخری بار اپ ڈیٹ: {date}",
+  "@ratesLastUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "دوبارہ کوشش کریں",
+  "dashboardLoadErrorDesc": "اس وقت ڈیش بورڈ لوڈ نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔"
+}

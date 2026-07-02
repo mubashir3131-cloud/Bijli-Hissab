@@ -1,0 +1,47 @@
+﻿{
+  "project_info": {
+    "project_number": "109866216385",
+    "project_id": "bijli-hisab-4a772",
+    "storage_bucket": "bijli-hisab-4a772.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109866216385:android:1544116aaac0028b489d40",
+        "android_client_info": {
+          "package_name": "com.bijlihisab.bijli_hisab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "109866216385-4dtbl8ctsp42bsf3pvjv6g4aedbjjua8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bijlihisab.bijli_hisab",
+            "certificate_hash": "0a24cca11aa05446b21f50cfaea42e9e5135b815"
+          }
+        },
+        {
+          "client_id": "109866216385-2n0rd0m8m4k07prlmf54nqod40uvff5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ8IOtNIfv32U0BuMPCnFLk73MLvCTZWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "109866216385-2n0rd0m8m4k07prlmf54nqod40uvff5a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

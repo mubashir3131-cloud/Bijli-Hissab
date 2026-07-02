@@ -1,0 +1,362 @@
+{
+  "@@locale": "en",
+  "appName": "Bijli Hisab",
+  "appTagline": "Understand your bill, ahead of time.",
+  "langEnglish": "English",
+  "langUrdu": "اردو",
+  "btnContinue": "Continue",
+  "btnSave": "Save",
+  "btnCancel": "Cancel",
+  "btnEdit": "Edit",
+  "btnDelete": "Delete",
+  "btnDone": "Done",
+  "btnSkip": "Skip",
+  "btnNext": "Next",
+  "btnAddMeter": "Add Meter",
+  "btnAddReading": "Add Reading",
+  "btnSignIn": "Sign In",
+  "btnCreateAccount": "Create Account",
+  "btnSignOut": "Sign Out",
+  "btnLinkAccount": "Save Your Data",
+  "splashLoading": "Loading...",
+  "langSelectTitle": "Choose Language",
+  "langSelectSubtitle": "You can change this anytime in Settings",
+  "introTitle1": "Know Your Bill Before It Arrives",
+  "introSubtitle1": "Enter your meter reading and see your estimated bill instantly.",
+  "introTitle2": "Stay in the Protected Zone",
+  "introSubtitle2": "See exactly how many units you have left before your tariff increases.",
+  "introTitle3": "Track Every Month",
+  "introSubtitle3": "View your usage history and spot trends before they cost you.",
+  "setupMetersTitle": "How many meters do you have?",
+  "setupMetersSubtitle": "You can add more later.",
+  "meter1": "1 Meter",
+  "meter2": "2 Meters",
+  "meter3Plus": "3 or More",
+  "addMeterTitle": "Set Up Your Meter",
+  "meterName": "Meter Name",
+  "meterNameHint": "e.g. Home, Shop, Office",
+  "meterType": "Meter Type",
+  "meterTypeHome": "Home",
+  "meterTypeShop": "Shop",
+  "meterTypeOffice": "Office",
+  "meterTypeCustom": "Custom",
+  "selectDisco": "Select Your DISCO",
+  "discoHint": "Your electricity distribution company",
+  "selectCategory": "Consumer Category",
+  "categoryLifeline": "Lifeline (up to 100 units)",
+  "categoryProtected": "Protected (up to 200 units)",
+  "categoryNonProtected": "Non-Protected (above 200 units)",
+  "categoryHelp": "Not sure? Most households in cities are Protected.",
+  "billingCycleDay": "Billing Cycle Start Day",
+  "billingCycleDayHint": "Day of month your cycle starts (e.g. 1, 5, 15)",
+  "firstReadingTitle": "Enter Your Current Reading",
+  "firstReadingSubtitle": "This is the number shown on your physical meter right now.",
+  "currentReading": "Current Reading",
+  "previousReading": "Previous Reading",
+  "readingDate": "Reading Date",
+  "readingUnit": "kWh (units)",
+  "readingHint": "Enter meter reading",
+  "previousReadingHelp": "From your last bill or last month's reading",
+  "homeTitle": "Bijli Hisab",
+  "homeGreeting": "Good {time}",
+  "@homeGreeting": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "cycleProgress": "Day {elapsed} of {total} in this cycle",
+  "@cycleProgress": {
+    "placeholders": {
+      "elapsed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "daysRemaining": "{days} days remaining",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "noReadingYet": "No reading entered yet for this cycle",
+  "addFirstReading": "Tap to add your first reading",
+  "unitsUsedSoFar": "{units} units used so far",
+  "@unitsUsedSoFar": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "costSoFar": "≈ {amount} so far",
+  "@costSoFar": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "remainingProtected": "{units} units left to stay {tier}",
+  "@remainingProtected": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      },
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "crossedTier": "You are now {tier} for this cycle",
+  "@crossedTier": {
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "projectionLine": "At {rate} units/day → projected {units} units by cycle-end",
+  "@projectionLine": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "projectedBill": "Projected bill: ≈ {amount}",
+  "@projectedBill": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "disclaimer": "This is an estimate. Your actual bill may differ due to FPA, taxes & DISCO charges.",
+  "disclaimerUrdu": "Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.",
+  "statusGreen": "On Track",
+  "statusOrange": "Approaching Limit",
+  "statusRed": "Limit Exceeded",
+  "tierLifeline": "Lifeline",
+  "tierProtected": "Protected",
+  "tierNonProtected": "Non-Protected",
+  "addReadingTitle": "Add New Reading",
+  "addReadingSubtitle": "Enter the reading shown on your meter",
+  "previousReadingLabel": "Previous: {value} units on {date}",
+  "@previousReadingLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rolloverTitle": "Meter Replaced or Rolled Over?",
+  "rolloverMessage": "Your new reading ({current}) is lower than the previous reading ({previous}). Has the meter been replaced, or did it roll over from 9999?",
+  "@rolloverMessage": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "String"
+      }
+    }
+  },
+  "rolloverConfirm": "Yes, meter was replaced",
+  "rolloverCancel": "Go back and correct",
+  "confirmTitle": "Reading Confirmed",
+  "unitsConsumed": "{units} units consumed",
+  "@unitsConsumed": {
+    "placeholders": {
+      "units": {
+        "type": "String"
+      }
+    }
+  },
+  "liveCost": "≈ {amount} this cycle so far",
+  "@liveCost": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "meterDetailTitle": "Meter Details",
+  "cycleStats": "This Cycle",
+  "historySection": "Past Readings",
+  "billBreakdownTitle": "Bill Breakdown",
+  "energyCharge": "Energy Charge",
+  "fixedCharge": "Fixed Monthly Charge",
+  "fpaCharge": "Fuel Price Adjustment (FPA)",
+  "qtaCharge": "Quarterly Tariff Adjustment (QTA)",
+  "gstCharge": "GST ({percent}%)",
+  "@gstCharge": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "totalBill": "Estimated Total",
+  "slabLabel": "Slab {min}–{max} units",
+  "@slabLabel": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ratePerUnit": "@ Rs {rate}/unit",
+  "@ratePerUnit": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "historyTitle": "History",
+  "chartTitle": "Usage Chart",
+  "last6Months": "6 Months",
+  "last12Months": "12 Months",
+  "comparisonTitle": "Bill Comparison",
+  "thisMonth": "This Month",
+  "lastMonth": "Last Month",
+  "sameMonthLastYear": "Same Month Last Year",
+  "yearlyTitle": "Yearly Summary",
+  "totalUnits": "Total Units",
+  "totalSpend": "Total Spend",
+  "avgMonthly": "Monthly Average",
+  "applianceTitle": "Appliance Calculator",
+  "applianceName": "Appliance",
+  "applianceWattage": "Wattage (W)",
+  "applianceDailyHours": "Daily Usage (hours)",
+  "applianceMonthlyUnits": "Monthly Units",
+  "applianceMonthlyCost": "Monthly Cost",
+  "addAppliance": "Add Appliance",
+  "notificationsTitle": "Alerts",
+  "noNotifications": "No alerts yet",
+  "markAllRead": "Mark All Read",
+  "settingsTitle": "Settings",
+  "settingsTheme": "Theme",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsThemeSystem": "System Default",
+  "settingsLanguage": "Language",
+  "settingsNotifications": "Notifications",
+  "settingsNotificationsOn": "Enabled",
+  "settingsNotificationsOff": "Disabled",
+  "settingsDisco": "My DISCO",
+  "settingsAccount": "Account",
+  "settingsManageMeters": "Manage Meters",
+  "settingsTariffInfo": "Tariff Information",
+  "settingsExport": "Export Data",
+  "settingsAbout": "About & Help",
+  "settingsPrivacy": "Data & Privacy",
+  "accountTitle": "Your Account",
+  "accountGuest": "Guest Account",
+  "accountGuestDesc": "Your data is saved to this device session. Sign in to protect it across reinstalls and devices.",
+  "accountLinked": "Account Linked",
+  "accountEmail": "Email",
+  "accountGoogle": "Continue with Google",
+  "accountEmailSignIn": "Sign In with Email",
+  "accountWhySignIn": "Why sign in?",
+  "accountWhySignInDesc": "Signing in links your meter history to a permanent account. If you reinstall the app or switch phones, your data stays safe.",
+  "accountLinkSuccess": "Account saved! Your data is now protected.",
+  "manageMetersTitle": "Manage Meters",
+  "archiveMeter": "Archive Meter",
+  "archivedMeters": "Archived Meters",
+  "restoreMeter": "Restore",
+  "deleteMeterPermanent": "Delete Permanently",
+  "deleteMeterWarning": "This will permanently delete this meter and all its history. This cannot be undone.",
+  "tariffInfoTitle": "Understanding Your Electricity Bill",
+  "tariffInfoLifelineTitle": "Lifeline Category",
+  "tariffInfoLifelineDesc": "Consumers using up to 100 units per month qualify for the lowest subsidised rate. This is the Lifeline category.",
+  "tariffInfoProtectedTitle": "Protected Category",
+  "tariffInfoProtectedDesc": "Consumers using up to 200 units per month get protected (subsidised) rates. Once you cross 200 units, your entire bill switches to Non-Protected rates.",
+  "tariffInfoNonProtTitle": "Non-Protected Category",
+  "tariffInfoNonProtDesc": "Consumers using over 200 units per month pay the full commercial rate — which is significantly higher. Each additional slab of 100 units has a progressively higher rate.",
+  "tariffInfoFpaTitle": "Fuel Price Adjustment (FPA)",
+  "tariffInfoFpaDesc": "Added monthly by your DISCO based on the cost of fuel used to generate electricity. It can be positive (adding to your bill) or negative (reducing it). Announced monthly.",
+  "tariffInfoQtaTitle": "Quarterly Tariff Adjustment (QTA)",
+  "tariffInfoQtaDesc": "A charge announced quarterly by NEPRA to adjust for changes in the cost of electricity generation.",
+  "tariffInfoTaxTitle": "GST & Other Taxes",
+  "tariffInfoTaxDesc": "18% GST is applied on the energy charge. Other levies may also appear on your physical bill.",
+  "tariffInfoFixedTitle": "Fixed Monthly Charge",
+  "tariffInfoFixedDesc": "A fixed amount charged every month regardless of how much electricity you use.",
+  "exportTitle": "Export Data",
+  "exportPdf": "Export as PDF",
+  "exportExcel": "Export as Excel",
+  "exportComingSoon": "Export feature coming soon in the next update.",
+  "aboutTitle": "About & Help",
+  "aboutVersion": "Version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutHowToRead": "How to Read Your Physical Meter",
+  "aboutHowToReadDesc": "Your electricity meter shows a 5 or 6 digit number. Write down the number shown (ignoring any digits after a decimal point). This is your current reading in kWh (units).",
+  "aboutFaq": "Frequently Asked Questions",
+  "faqQ1": "Why does my estimated bill differ from the actual bill?",
+  "faqA1": "Your actual bill includes FPA, QTA, taxes, and other DISCO charges that vary monthly and cannot be predicted exactly. The app gives you the best estimate based on slab rates alone.",
+  "faqQ2": "What is Protected vs Non-Protected?",
+  "faqA2": "If you use 200 units or fewer per month, you get subsidised Protected rates. Above 200 units, you pay the full Non-Protected commercial rate — which can be 2–3× higher for the same units.",
+  "faqQ3": "Can I track multiple meters?",
+  "faqA3": "Yes. Add a meter for each connection — home, shop, office, or rental — from the Manage Meters screen.",
+  "privacyTitle": "Data & Privacy",
+  "privacyDesc": "Bijli Hisab stores your meter readings and bill estimates securely in Firebase Firestore under your account. No one else can access your data.",
+  "privacyWhatStored": "What We Store",
+  "privacyWhatStoredDesc": "Meter names, readings, calculated bill estimates, and your app preferences. We do not store your actual bills or any payment information.",
+  "privacyDeleteAccount": "Delete My Account & Data",
+  "privacyDeleteConfirm": "Delete Everything",
+  "privacyDeleteWarning": "This will permanently delete your account and all your meter history from our servers. This cannot be undone.",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "errorNoInternet": "No internet connection",
+  "errorNoInternetDesc": "Bijli Hisab needs internet to load and save your latest Firestore data. Check your connection and try again.",
+  "errorInvalidReading": "Please enter a valid reading number.",
+  "errorReadingTooLow": "Reading cannot be lower than the previous reading.",
+  "errorDuplicateReading": "A reading for this date already exists. Do you want to overwrite it?",
+  "errorAccountAlreadyLinked": "This account is already linked to another Bijli Hisab profile. Please sign out and sign in with that account instead.",
+  "errorEmailInUse": "This email is already registered. Please sign in instead.",
+  "errorWeakPassword": "Password must be at least 6 characters.",
+  "errorInvalidEmail": "Please enter a valid email address.",
+  "signInPromptTitle": "Protect Your Data",
+  "signInPromptBody": "You've logged {count} readings. Sign in to keep them safe if you reinstall the app.",
+  "@signInPromptBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signInPromptAction": "Save My Data",
+  "signInPromptDismiss": "Not Now",
+  "offlineBanner": "Offline — showing cached data",
+  "ratesLastUpdated": "Rates last updated: {date}",
+  "@ratesLastUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "dashboardLoadErrorDesc": "We could not load your dashboard right now. Please try again."
+}
