@@ -21,8 +21,9 @@ class _ApplianceCalculatorScreenState
     extends ConsumerState<ApplianceCalculatorScreen> {
   final List<_Appliance> _appliances = _Appliance.defaults();
 
-  double get _totalMonthlyUnits =>
-      _appliances.where((a) => a.included).fold(0.0, (s, a) => s + a.monthlyUnits);
+  double get _totalMonthlyUnits => _appliances
+      .where((a) => a.included)
+      .fold(0.0, (s, a) => s + a.monthlyUnits);
 
   @override
   Widget build(BuildContext context) {
@@ -49,9 +50,11 @@ class _ApplianceCalculatorScreenState
         : null;
 
     return Scaffold(
-      backgroundColor: isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
+      backgroundColor:
+          isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
       appBar: AppBar(
-          title: const Text('Appliance Calculator'), backgroundColor: Colors.transparent),
+          title: const Text('Appliance Calculator'),
+          backgroundColor: Colors.transparent),
       body: Column(
         children: [
           Expanded(
@@ -64,7 +67,8 @@ class _ApplianceCalculatorScreenState
                   decoration: BoxDecoration(
                     color: AppColors.accentLight,
                     borderRadius: BorderRadius.circular(AppSpacing.radiusMd),
-                    border: Border.all(color: AppColors.accent.withValues(alpha: 0.3)),
+                    border: Border.all(
+                        color: AppColors.accent.withValues(alpha: 0.3)),
                   ),
                   child: Row(
                     children: [
@@ -74,7 +78,8 @@ class _ApplianceCalculatorScreenState
                       Expanded(
                         child: Text(
                           'Estimate how much each appliance costs per month at current tariff rates.',
-                          style: AppTextStyles.bodySmall.copyWith(color: AppColors.nearBlack),
+                          style: AppTextStyles.bodySmall
+                              .copyWith(color: AppColors.nearBlack),
                         ),
                       ),
                     ],
@@ -107,7 +112,9 @@ class _ApplianceCalculatorScreenState
               color: isDark ? AppColors.surfaceDark : AppColors.surfaceLight,
               border: Border(
                   top: BorderSide(
-                      color: isDark ? AppColors.borderDark : AppColors.borderLight)),
+                      color: isDark
+                          ? AppColors.borderDark
+                          : AppColors.borderLight)),
             ),
             child: Column(
               children: [
@@ -118,25 +125,25 @@ class _ApplianceCalculatorScreenState
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text('Total Monthly Units',
-                            style: AppTextStyles.bodySmall.copyWith(
-                                color: AppColors.midGray)),
+                            style: AppTextStyles.bodySmall
+                                .copyWith(color: AppColors.midGray)),
                         Text('${_totalMonthlyUnits.toStringAsFixed(1)} units',
-                            style: AppTextStyles.statNumber.copyWith(
-                                color: AppColors.accent)),
+                            style: AppTextStyles.statNumber
+                                .copyWith(color: AppColors.accent)),
                       ],
                     ),
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
                         Text('≈ Monthly Cost',
-                            style: AppTextStyles.bodySmall.copyWith(
-                                color: AppColors.midGray)),
+                            style: AppTextStyles.bodySmall
+                                .copyWith(color: AppColors.midGray)),
                         Text(
                           totalBillResult != null
                               ? 'Rs ${totalBillResult.totalEstimatedBill.toStringAsFixed(0)}'
                               : '—',
-                          style: AppTextStyles.statNumber.copyWith(
-                              color: AppColors.accent),
+                          style: AppTextStyles.statNumber
+                              .copyWith(color: AppColors.accent),
                         ),
                       ],
                     ),
@@ -173,25 +180,31 @@ class _ApplianceCalculatorScreenState
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            TextField(controller: nameCtrl,
+            TextField(
+                controller: nameCtrl,
                 decoration: const InputDecoration(labelText: 'Appliance Name')),
             AppSpacing.gapSm,
-            TextField(controller: wattCtrl, keyboardType: TextInputType.number,
+            TextField(
+                controller: wattCtrl,
+                keyboardType: TextInputType.number,
                 decoration: const InputDecoration(labelText: 'Wattage (W)')),
           ],
         ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Cancel')),
+          TextButton(
+              onPressed: () => Navigator.pop(ctx), child: const Text('Cancel')),
           ElevatedButton(
             onPressed: () {
               final w = double.tryParse(wattCtrl.text) ?? 0;
               setState(() => _appliances.add(_Appliance(
-                name: nameCtrl.text.trim().isEmpty ? 'Custom' : nameCtrl.text.trim(),
-                icon: Icons.electrical_services_rounded,
-                wattage: w,
-                dailyHours: 1,
-                included: true,
-              )));
+                    name: nameCtrl.text.trim().isEmpty
+                        ? 'Custom'
+                        : nameCtrl.text.trim(),
+                    icon: Icons.electrical_services_rounded,
+                    wattage: w,
+                    dailyHours: 1,
+                    included: true,
+                  )));
               Navigator.pop(ctx);
             },
             child: const Text('Add'),
@@ -209,7 +222,10 @@ class _ApplianceCard extends StatelessWidget {
   final dynamic meter;
   final ValueChanged<_Appliance> onChanged;
   const _ApplianceCard(
-      {required this.appliance, required this.isDark, this.tariff, this.meter,
+      {required this.appliance,
+      required this.isDark,
+      this.tariff,
+      this.meter,
       required this.onChanged});
 
   @override
@@ -242,26 +258,34 @@ class _ApplianceCard extends StatelessWidget {
             Row(
               children: [
                 Container(
-                  width: 36, height: 36,
+                  width: 36,
+                  height: 36,
                   decoration: BoxDecoration(
-                    color: appliance.included ? AppColors.accentLight : AppColors.lightGray,
+                    color: appliance.included
+                        ? AppColors.accentLight
+                        : AppColors.lightGray,
                     borderRadius: BorderRadius.circular(8),
                   ),
-                  child: Icon(appliance.icon, size: 20,
-                      color: appliance.included ? AppColors.accent : AppColors.midGray),
+                  child: Icon(appliance.icon,
+                      size: 20,
+                      color: appliance.included
+                          ? AppColors.accent
+                          : AppColors.midGray),
                 ),
                 AppSpacing.gapHSm,
                 Expanded(
                   child: Text(appliance.name,
                       style: AppTextStyles.titleMedium.copyWith(
                           color: appliance.included
-                              ? (isDark ? AppColors.nearWhite : AppColors.nearBlack)
+                              ? (isDark
+                                  ? AppColors.nearWhite
+                                  : AppColors.nearBlack)
                               : AppColors.midGray)),
                 ),
                 Switch(
                   value: appliance.included,
                   onChanged: (v) => onChanged(appliance.copyWith(included: v)),
-                  activeColor: AppColors.accent,
+                  activeThumbColor: AppColors.accent,
                 ),
               ],
             ),
@@ -269,38 +293,46 @@ class _ApplianceCard extends StatelessWidget {
               AppSpacing.gapSm,
               Row(
                 children: [
-                  const Icon(Icons.numbers_rounded, size: 14, color: AppColors.midGray),
+                  const Icon(Icons.numbers_rounded,
+                      size: 14, color: AppColors.midGray),
                   AppSpacing.gapHSm,
                   Text('Qty ${appliance.quantity}',
-                      style: AppTextStyles.bodySmall.copyWith(color: AppColors.midGray)),
+                      style: AppTextStyles.bodySmall
+                          .copyWith(color: AppColors.midGray)),
                   const Spacer(),
                   IconButton(
                     icon: const Icon(Icons.remove_circle_outline_rounded),
                     onPressed: appliance.quantity > 1
-                        ? () => onChanged(appliance.copyWith(quantity: appliance.quantity - 1))
+                        ? () => onChanged(appliance.copyWith(
+                            quantity: appliance.quantity - 1))
                         : null,
                   ),
                   IconButton(
                     icon: const Icon(Icons.add_circle_outline_rounded),
-                    onPressed: () => onChanged(appliance.copyWith(quantity: appliance.quantity + 1)),
+                    onPressed: () => onChanged(
+                        appliance.copyWith(quantity: appliance.quantity + 1)),
                   ),
                 ],
               ),
               // Hours slider
               Row(
                 children: [
-                  const Icon(Icons.access_time_rounded, size: 14, color: AppColors.midGray),
+                  const Icon(Icons.access_time_rounded,
+                      size: 14, color: AppColors.midGray),
                   AppSpacing.gapHSm,
                   Text('${appliance.dailyHours.toStringAsFixed(0)}h/day',
-                      style: AppTextStyles.bodySmall.copyWith(color: AppColors.midGray)),
+                      style: AppTextStyles.bodySmall
+                          .copyWith(color: AppColors.midGray)),
                   Expanded(
                     child: Slider(
                       value: appliance.dailyHours,
-                      min: 0.5, max: 24,
+                      min: 0.5,
+                      max: 24,
                       divisions: 47,
                       activeColor: AppColors.accent,
                       inactiveColor: AppColors.lightGray,
-                      onChanged: (v) => onChanged(appliance.copyWith(dailyHours: v)),
+                      onChanged: (v) =>
+                          onChanged(appliance.copyWith(dailyHours: v)),
                     ),
                   ),
                 ],
@@ -309,9 +341,11 @@ class _ApplianceCard extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text('${units.toStringAsFixed(1)} units/month',
-                      style: AppTextStyles.bodySmall.copyWith(color: AppColors.accent)),
+                      style: AppTextStyles.bodySmall
+                          .copyWith(color: AppColors.accent)),
                   Text('≈ Rs ${cost.toStringAsFixed(0)}/month',
-                      style: AppTextStyles.bodySmall.copyWith(color: AppColors.accent)),
+                      style: AppTextStyles.bodySmall
+                          .copyWith(color: AppColors.accent)),
                 ],
               ),
             ],
@@ -341,7 +375,8 @@ class _Appliance {
 
   double get monthlyUnits => (wattage / 1000) * dailyHours * 30 * quantity;
 
-  _Appliance copyWith({double? dailyHours, bool? included, int? quantity}) => _Appliance(
+  _Appliance copyWith({double? dailyHours, bool? included, int? quantity}) =>
+      _Appliance(
         name: name,
         icon: icon,
         wattage: wattage,
@@ -351,14 +386,50 @@ class _Appliance {
       );
 
   static List<_Appliance> defaults() => const [
-    _Appliance(name: 'Air Conditioner', icon: Icons.ac_unit_rounded, wattage: 1500, dailyHours: 8),
-    _Appliance(name: 'Refrigerator', icon: Icons.kitchen_rounded, wattage: 150, dailyHours: 24),
-    _Appliance(name: 'Ceiling Fan', icon: Icons.wind_power_rounded, wattage: 75, dailyHours: 12),
-    _Appliance(name: 'Iron', icon: Icons.iron_rounded, wattage: 1000, dailyHours: 1),
-    _Appliance(name: 'Washing Machine', icon: Icons.local_laundry_service_rounded, wattage: 500, dailyHours: 1),
-    _Appliance(name: 'Water Motor', icon: Icons.water_rounded, wattage: 750, dailyHours: 2),
-    _Appliance(name: 'Geyser / Heater', icon: Icons.hot_tub_rounded, wattage: 1500, dailyHours: 1),
-    _Appliance(name: 'LED Bulbs (×5)', icon: Icons.lightbulb_rounded, wattage: 50, dailyHours: 6),
-    _Appliance(name: 'Television', icon: Icons.tv_rounded, wattage: 100, dailyHours: 5),
-  ];
+        _Appliance(
+            name: 'Air Conditioner',
+            icon: Icons.ac_unit_rounded,
+            wattage: 1500,
+            dailyHours: 8),
+        _Appliance(
+            name: 'Refrigerator',
+            icon: Icons.kitchen_rounded,
+            wattage: 150,
+            dailyHours: 24),
+        _Appliance(
+            name: 'Ceiling Fan',
+            icon: Icons.wind_power_rounded,
+            wattage: 75,
+            dailyHours: 12),
+        _Appliance(
+            name: 'Iron',
+            icon: Icons.iron_rounded,
+            wattage: 1000,
+            dailyHours: 1),
+        _Appliance(
+            name: 'Washing Machine',
+            icon: Icons.local_laundry_service_rounded,
+            wattage: 500,
+            dailyHours: 1),
+        _Appliance(
+            name: 'Water Motor',
+            icon: Icons.water_rounded,
+            wattage: 750,
+            dailyHours: 2),
+        _Appliance(
+            name: 'Geyser / Heater',
+            icon: Icons.hot_tub_rounded,
+            wattage: 1500,
+            dailyHours: 1),
+        _Appliance(
+            name: 'LED Bulbs (×5)',
+            icon: Icons.lightbulb_rounded,
+            wattage: 50,
+            dailyHours: 6),
+        _Appliance(
+            name: 'Television',
+            icon: Icons.tv_rounded,
+            wattage: 100,
+            dailyHours: 5),
+      ];
 }

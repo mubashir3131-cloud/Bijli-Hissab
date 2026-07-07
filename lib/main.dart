@@ -2,7 +2,7 @@
 
 import 'dart:async';
 
-import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:flutter/foundation.dart' show kDebugMode, kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -45,23 +45,8 @@ Future<void> main() async {
     // web Firebase config yet. Use local SharedPreferences-backed repositories
     // so the complete user flow can be tested in Chrome instead of crashing at
     // startup with a blank page.
-    if (kIsWeb) {
-      final localStore = LocalDataStore(prefs);
-      runApp(
-        ProviderScope(
-          overrides: [
-            sharedPreferencesProvider.overrideWithValue(prefs),
-            demoModeProvider.overrideWithValue(true),
-            authRepositoryProvider.overrideWithValue(_WebAuthRepository()),
-            meterRepositoryProvider.overrideWithValue(LocalMeterRepository(localStore)),
-            readingRepositoryProvider.overrideWithValue(LocalReadingRepository(localStore)),
-            billRepositoryProvider.overrideWithValue(LocalBillRepository(localStore)),
-            alertRepositoryProvider.overrideWithValue(LocalAlertRepository(localStore)),
-            tariffRepositoryProvider.overrideWithValue(TariffRepository.fallback()),
-          ],
-          child: const BijliHisabApp(),
-        ),
-      );
+    if (kIsWeb || kDebugMode) {
+      _runLocalApp(prefs);
       return;
     }
 
@@ -70,8 +55,8 @@ Future<void> main() async {
         options: DefaultFirebaseOptions.currentPlatform,
       );
       firebaseReady = true;
-    } catch (e, stackTrace) {
-      runApp(_StartupErrorApp(error: e, stackTrace: stackTrace));
+    } catch (_) {
+      _runLocalApp(prefs);
       return;
     }
 
@@ -92,7 +77,30 @@ Future<void> main() async {
   });
 }
 
-class _WebAuthRepository implements AuthRepository {
+void _runLocalApp(SharedPreferences prefs) {
+  final localStore = LocalDataStore(prefs);
+  runApp(
+    ProviderScope(
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+        demoModeProvider.overrideWithValue(true),
+        authRepositoryProvider.overrideWithValue(_LocalAuthRepository()),
+        meterRepositoryProvider
+            .overrideWithValue(LocalMeterRepository(localStore)),
+        readingRepositoryProvider
+            .overrideWithValue(LocalReadingRepository(localStore)),
+        billRepositoryProvider
+            .overrideWithValue(LocalBillRepository(localStore)),
+        alertRepositoryProvider
+            .overrideWithValue(LocalAlertRepository(localStore)),
+        tariffRepositoryProvider.overrideWithValue(TariffRepository.fallback()),
+      ],
+      child: const BijliHisabApp(),
+    ),
+  );
+}
+
+class _LocalAuthRepository implements AuthRepository {
   @override
   Stream<User?> get authStateChanges => Stream<User?>.value(null);
 
@@ -101,7 +109,7 @@ class _WebAuthRepository implements AuthRepository {
 
   @override
   Future<UserCredential> signInAnonymously() async {
-    throw StateError('Firebase Auth is disabled in local web demo mode.');
+    throw StateError('Firebase Auth is disabled in local demo mode.');
   }
 
   @override
@@ -109,7 +117,7 @@ class _WebAuthRepository implements AuthRepository {
     required String email,
     required String password,
   }) async {
-    throw UnimplementedError('Email sign-in requires Firebase web config.');
+    throw UnimplementedError('Email sign-in requires Firebase config.');
   }
 
   @override
@@ -117,17 +125,19 @@ class _WebAuthRepository implements AuthRepository {
     required String email,
     required String password,
   }) async {
-    throw UnimplementedError('Email account creation requires Firebase web config.');
+    throw UnimplementedError(
+        'Email account creation requires Firebase config.');
   }
 
   @override
   Future<UserCredential?> signInWithGoogle() async {
-    throw UnimplementedError('Google sign-in requires Firebase web config.');
+    throw UnimplementedError('Google sign-in requires Firebase config.');
   }
 
   @override
   Future<UserCredential?> linkAnonymousToGoogle() async {
-    throw UnimplementedError('Google account linking requires Firebase web config.');
+    throw UnimplementedError(
+        'Google account linking requires Firebase config.');
   }
 
   @override
@@ -135,7 +145,7 @@ class _WebAuthRepository implements AuthRepository {
     required String email,
     required String password,
   }) async {
-    throw UnimplementedError('Email account linking requires Firebase web config.');
+    throw UnimplementedError('Email account linking requires Firebase config.');
   }
 
   @override
@@ -146,7 +156,7 @@ class _WebAuthRepository implements AuthRepository {
 
   @override
   Future<void> sendPasswordResetEmail(String email) async {
-    throw UnimplementedError('Password reset requires Firebase web config.');
+    throw UnimplementedError('Password reset requires Firebase config.');
   }
 }
 

@@ -52,11 +52,17 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
     final paid = double.tryParse(_paidBillCtrl.text.trim());
 
     if (previous == null || current == null) {
-      setState(() => _error = t(context, 'Please enter valid previous and current readings.', 'براہِ کرم درست پچھلی اور موجودہ ریڈنگ درج کریں۔'));
+      setState(() => _error = t(
+          context,
+          'Please enter valid previous and current readings.',
+          'براہِ کرم درست پچھلی اور موجودہ ریڈنگ درج کریں۔'));
       return;
     }
     if (current < previous) {
-      setState(() => _error = t(context, 'Current reading cannot be less than previous reading.', 'موجودہ ریڈنگ پچھلی ریڈنگ سے کم نہیں ہو سکتی۔'));
+      setState(() => _error = t(
+          context,
+          'Current reading cannot be less than previous reading.',
+          'موجودہ ریڈنگ پچھلی ریڈنگ سے کم نہیں ہو سکتی۔'));
       return;
     }
 
@@ -76,7 +82,8 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
     });
   }
 
-  InputDecoration _inputDecoration(String label, String hint) => InputDecoration(
+  InputDecoration _inputDecoration(String label, String hint) =>
+      InputDecoration(
         labelText: label,
         hintText: hint,
       );
@@ -87,10 +94,13 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
     final result = _result;
     final units = _units;
     final paid = _paidBill;
-    final diff = result != null && paid != null ? result.totalEstimatedBill - paid : null;
+    final diff = result != null && paid != null
+        ? result.totalEstimatedBill - paid
+        : null;
 
     return Scaffold(
-      backgroundColor: isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
+      backgroundColor:
+          isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
       appBar: AppBar(
         title: Text(t(context, 'Test Previous Bill', 'پچھلا بل ٹیسٹ کریں')),
         backgroundColor: Colors.transparent,
@@ -110,13 +120,16 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
                       padding: const EdgeInsets.all(AppSpacing.cardPadding),
                       decoration: BoxDecoration(
                         color: AppColors.accentLight,
-                        borderRadius: BorderRadius.circular(AppSpacing.radiusMd),
-                        border: Border.all(color: AppColors.accent.withValues(alpha: 0.3)),
+                        borderRadius:
+                            BorderRadius.circular(AppSpacing.radiusMd),
+                        border: Border.all(
+                            color: AppColors.accent.withValues(alpha: 0.3)),
                       ),
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Icon(Icons.science_rounded, color: AppColors.accent),
+                          const Icon(Icons.science_rounded,
+                              color: AppColors.accent),
                           AppSpacing.gapHSm,
                           Expanded(
                             child: Text(
@@ -125,7 +138,8 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
                                 'Use this as a temporary calculator to compare your paid bill with the app estimate. This data is not saved.',
                                 'اپنے ادا شدہ بل کو ایپ کے اندازے سے ملانے کے لیے یہ عارضی کیلکولیٹر استعمال کریں۔ یہ ڈیٹا محفوظ نہیں ہوتا۔',
                               ),
-                              style: AppTextStyles.bodyMedium.copyWith(color: AppColors.nearBlack),
+                              style: AppTextStyles.bodyMedium
+                                  .copyWith(color: AppColors.nearBlack),
                             ),
                           ),
                         ],
@@ -136,34 +150,42 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
                       children: [
                         Expanded(
                           child: DropdownButtonFormField<String>(
-                            value: _disco,
-                            decoration: _inputDecoration(t(context, 'DISCO', 'بجلی کمپنی'), ''),
+                            initialValue: _disco,
+                            decoration: _inputDecoration(
+                                t(context, 'DISCO', 'بجلی کمپنی'), ''),
                             items: AppConstants.discoList
-                                .map((d) => DropdownMenuItem(value: d, child: Text(d)))
+                                .map((d) =>
+                                    DropdownMenuItem(value: d, child: Text(d)))
                                 .toList(),
-                            onChanged: (v) => setState(() => _disco = v ?? _disco),
+                            onChanged: (v) =>
+                                setState(() => _disco = v ?? _disco),
                           ),
                         ),
                         AppSpacing.gapHMd,
                         Expanded(
                           child: DropdownButtonFormField<String>(
-                            value: _category,
-                            decoration: _inputDecoration(t(context, 'Category', 'کیٹیگری'), ''),
+                            initialValue: _category,
+                            decoration: _inputDecoration(
+                                t(context, 'Category', 'کیٹیگری'), ''),
                             items: [
                               DropdownMenuItem(
                                 value: AppConstants.categoryLifeline,
-                                child: Text(t(context, 'Lifeline', 'لائف لائن')),
+                                child:
+                                    Text(t(context, 'Lifeline', 'لائف لائن')),
                               ),
                               DropdownMenuItem(
                                 value: AppConstants.categoryProtected,
-                                child: Text(t(context, 'Protected', 'پروٹیکٹڈ')),
+                                child:
+                                    Text(t(context, 'Protected', 'پروٹیکٹڈ')),
                               ),
                               DropdownMenuItem(
                                 value: AppConstants.categoryNonProtected,
-                                child: Text(t(context, 'Non-Protected', 'نان پروٹیکٹڈ')),
+                                child: Text(t(
+                                    context, 'Non-Protected', 'نان پروٹیکٹڈ')),
                               ),
                             ],
-                            onChanged: (v) => setState(() => _category = v ?? _category),
+                            onChanged: (v) =>
+                                setState(() => _category = v ?? _category),
                           ),
                         ),
                       ],
@@ -171,23 +193,39 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
                     AppSpacing.gapLg,
                     TextFormField(
                       controller: _previousCtrl,
-                      keyboardType: const TextInputType.numberWithOptions(decimal: true),
-                      inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))],
-                      decoration: _inputDecoration(t(context, 'Previous Reading', 'پچھلی ریڈنگ'), '14584'),
+                      keyboardType:
+                          const TextInputType.numberWithOptions(decimal: true),
+                      inputFormatters: [
+                        FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))
+                      ],
+                      decoration: _inputDecoration(
+                          t(context, 'Previous Reading', 'پچھلی ریڈنگ'),
+                          '14584'),
                     ),
                     AppSpacing.gapLg,
                     TextFormField(
                       controller: _currentCtrl,
-                      keyboardType: const TextInputType.numberWithOptions(decimal: true),
-                      inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))],
-                      decoration: _inputDecoration(t(context, 'Current Reading', 'موجودہ ریڈنگ'), '14749'),
+                      keyboardType:
+                          const TextInputType.numberWithOptions(decimal: true),
+                      inputFormatters: [
+                        FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))
+                      ],
+                      decoration: _inputDecoration(
+                          t(context, 'Current Reading', 'موجودہ ریڈنگ'),
+                          '14749'),
                     ),
                     AppSpacing.gapLg,
                     TextFormField(
                       controller: _paidBillCtrl,
-                      keyboardType: const TextInputType.numberWithOptions(decimal: true),
-                      inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))],
-                      decoration: _inputDecoration(t(context, 'Paid Bill Amount (optional)', 'ادا شدہ بل رقم، اختیاری'), '2709'),
+                      keyboardType:
+                          const TextInputType.numberWithOptions(decimal: true),
+                      inputFormatters: [
+                        FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))
+                      ],
+                      decoration: _inputDecoration(
+                          t(context, 'Paid Bill Amount (optional)',
+                              'ادا شدہ بل رقم، اختیاری'),
+                          '2709'),
                     ),
                     AppSpacing.gapXl,
                     SizedBox(
@@ -195,35 +233,60 @@ class _TestMeterScreenState extends ConsumerState<TestMeterScreen> {
                       child: ElevatedButton.icon(
                         onPressed: _calculate,
                         icon: const Icon(Icons.calculate_rounded),
-                        label: Text(t(context, 'Calculate Test Bill', 'ٹیسٹ بل نکالیں')),
+                        label: Text(t(
+                            context, 'Calculate Test Bill', 'ٹیسٹ بل نکالیں')),
                       ),
                     ),
                     if (_error != null) ...[
                       AppSpacing.gapLg,
-                      Text(_error!, style: AppTextStyles.bodyMedium.copyWith(color: AppColors.statusRedLight)),
+                      Text(_error!,
+                          style: AppTextStyles.bodyMedium
+                              .copyWith(color: AppColors.statusRedLight)),
                     ],
                     if (result != null && units != null) ...[
                       AppSpacing.gapXl,
                       Container(
                         width: double.infinity,
-                        padding: const EdgeInsets.all(AppSpacing.cardPaddingLarge),
+                        padding:
+                            const EdgeInsets.all(AppSpacing.cardPaddingLarge),
                         decoration: BoxDecoration(
-                          color: isDark ? AppColors.surfaceDark : AppColors.surfaceLight,
-                          borderRadius: BorderRadius.circular(AppSpacing.radiusXl),
-                          border: Border.all(color: isDark ? AppColors.borderDark : AppColors.borderLight),
+                          color: isDark
+                              ? AppColors.surfaceDark
+                              : AppColors.surfaceLight,
+                          borderRadius:
+                              BorderRadius.circular(AppSpacing.radiusXl),
+                          border: Border.all(
+                              color: isDark
+                                  ? AppColors.borderDark
+                                  : AppColors.borderLight),
                         ),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(t(context, 'Result', 'نتیجہ'), style: AppTextStyles.headlineSmall.copyWith(color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                            Text(t(context, 'Result', 'نتیجہ'),
+                                style: AppTextStyles.headlineSmall.copyWith(
+                                    color: isDark
+                                        ? AppColors.nearWhite
+                                        : AppColors.nearBlack)),
                             AppSpacing.gapMd,
-                            _ResultLine(label: t(context, 'Units', 'یونٹ'), value: units.toStringAsFixed(0)),
-                            _ResultLine(label: t(context, 'Energy + taxes estimate', 'توانائی + ٹیکس اندازہ'), value: 'Rs ${result.totalEstimatedBill.toStringAsFixed(0)}'),
-                            if (paid != null) _ResultLine(label: t(context, 'Your paid bill', 'آپ کا ادا شدہ بل'), value: 'Rs ${paid.toStringAsFixed(0)}'),
+                            _ResultLine(
+                                label: t(context, 'Units', 'یونٹ'),
+                                value: units.toStringAsFixed(0)),
+                            _ResultLine(
+                                label: t(context, 'Energy + taxes estimate',
+                                    'توانائی + ٹیکس اندازہ'),
+                                value:
+                                    'Rs ${result.totalEstimatedBill.toStringAsFixed(0)}'),
+                            if (paid != null)
+                              _ResultLine(
+                                  label: t(context, 'Your paid bill',
+                                      'آپ کا ادا شدہ بل'),
+                                  value: 'Rs ${paid.toStringAsFixed(0)}'),
                             if (diff != null)
                               _ResultLine(
                                 label: t(context, 'Difference', 'فرق'),
-                                value: 'Rs ${diff.abs().toStringAsFixed(0)} ${diff >= 0 ? t(context, 'higher', 'زیادہ') : t(context, 'lower', 'کم')}',
+                                value:
+                                    'Rs ${diff.abs().toStringAsFixed(0)} ${diff >= 0 ? t(context, 'higher', 'زیادہ') : t(context, 'lower', 'کم')}',
                               ),
                             AppSpacing.gapMd,
                             Text(
@@ -260,8 +323,13 @@ class _ResultLine extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: AppSpacing.sm),
       child: Row(
         children: [
-          Expanded(child: Text(label, style: AppTextStyles.bodyMedium.copyWith(color: AppColors.midGray))),
-          Text(value, style: AppTextStyles.titleMedium.copyWith(color: AppColors.accent)),
+          Expanded(
+              child: Text(label,
+                  style: AppTextStyles.bodyMedium
+                      .copyWith(color: AppColors.midGray))),
+          Text(value,
+              style:
+                  AppTextStyles.titleMedium.copyWith(color: AppColors.accent)),
         ],
       ),
     );

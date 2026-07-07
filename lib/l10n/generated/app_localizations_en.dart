@@ -75,19 +75,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String get introTitle1 => 'Know Your Bill Before It Arrives';
 
   @override
-  String get introSubtitle1 => 'Enter your meter reading and see your estimated bill instantly.';
+  String get introSubtitle1 =>
+      'Enter your meter reading and see your estimated bill instantly.';
 
   @override
   String get introTitle2 => 'Stay in the Protected Zone';
 
   @override
-  String get introSubtitle2 => 'See exactly how many units you have left before your tariff increases.';
+  String get introSubtitle2 =>
+      'See exactly how many units you have left before your tariff increases.';
 
   @override
   String get introTitle3 => 'Track Every Month';
 
   @override
-  String get introSubtitle3 => 'View your usage history and spot trends before they cost you.';
+  String get introSubtitle3 =>
+      'View your usage history and spot trends before they cost you.';
 
   @override
   String get setupMetersTitle => 'How many meters do you have?';
@@ -147,19 +150,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String get categoryNonProtected => 'Non-Protected (above 200 units)';
 
   @override
-  String get categoryHelp => 'Not sure? Most households in cities are Protected.';
+  String get categoryHelp =>
+      'Not sure? Most households in cities are Protected.';
 
   @override
   String get billingCycleDay => 'Billing Cycle Start Day';
 
   @override
-  String get billingCycleDayHint => 'Day of month your cycle starts (e.g. 1, 5, 15)';
+  String get billingCycleDayHint =>
+      'Day of month your cycle starts (e.g. 1, 5, 15)';
 
   @override
   String get firstReadingTitle => 'Enter Your Current Reading';
 
   @override
-  String get firstReadingSubtitle => 'This is the number shown on your physical meter right now.';
+  String get firstReadingSubtitle =>
+      'This is the number shown on your physical meter right now.';
 
   @override
   String get currentReading => 'Current Reading';
@@ -177,7 +183,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get readingHint => 'Enter meter reading';
 
   @override
-  String get previousReadingHelp => 'From your last bill or last month\'s reading';
+  String get previousReadingHelp =>
+      'From your last bill or last month\'s reading';
 
   @override
   String get homeTitle => 'Bijli Hisab';
@@ -234,10 +241,12 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get disclaimer => 'This is an estimate. Your actual bill may differ due to FPA, taxes & DISCO charges.';
+  String get disclaimer =>
+      'This is an estimate. Your actual bill may differ due to FPA, taxes & DISCO charges.';
 
   @override
-  String get disclaimerUrdu => 'Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.';
+  String get disclaimerUrdu =>
+      'Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.';
 
   @override
   String get statusGreen => 'On Track';
@@ -458,7 +467,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountGuest => 'Guest Account';
 
   @override
-  String get accountGuestDesc => 'Your data is saved to this device session. Sign in to protect it across reinstalls and devices.';
+  String get accountGuestDesc =>
+      'Your data is saved to this device session. Sign in to protect it across reinstalls and devices.';
 
   @override
   String get accountLinked => 'Account Linked';
@@ -476,7 +486,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountWhySignIn => 'Why sign in?';
 
   @override
-  String get accountWhySignInDesc => 'Signing in links your meter history to a permanent account. If you reinstall the app or switch phones, your data stays safe.';
+  String get accountWhySignInDesc =>
+      'Signing in links your meter history to a permanent account. If you reinstall the app or switch phones, your data stays safe.';
 
   @override
   String get accountLinkSuccess => 'Account saved! Your data is now protected.';
@@ -497,7 +508,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get deleteMeterPermanent => 'Delete Permanently';
 
   @override
-  String get deleteMeterWarning => 'This will permanently delete this meter and all its history. This cannot be undone.';
+  String get deleteMeterWarning =>
+      'This will permanently delete this meter and all its history. This cannot be undone.';
 
   @override
   String get tariffInfoTitle => 'Understanding Your Electricity Bill';
@@ -506,43 +518,50 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tariffInfoLifelineTitle => 'Lifeline Category';
 
   @override
-  String get tariffInfoLifelineDesc => 'Consumers using up to 100 units per month qualify for the lowest subsidised rate. This is the Lifeline category.';
+  String get tariffInfoLifelineDesc =>
+      'Consumers using up to 100 units per month qualify for the lowest subsidised rate. This is the Lifeline category.';
 
   @override
   String get tariffInfoProtectedTitle => 'Protected Category';
 
   @override
-  String get tariffInfoProtectedDesc => 'Consumers using up to 200 units per month get protected (subsidised) rates. Once you cross 200 units, your entire bill switches to Non-Protected rates.';
+  String get tariffInfoProtectedDesc =>
+      'Consumers using up to 200 units per month get protected (subsidised) rates. Once you cross 200 units, your entire bill switches to Non-Protected rates.';
 
   @override
   String get tariffInfoNonProtTitle => 'Non-Protected Category';
 
   @override
-  String get tariffInfoNonProtDesc => 'Consumers using over 200 units per month pay the full commercial rate — which is significantly higher. Each additional slab of 100 units has a progressively higher rate.';
+  String get tariffInfoNonProtDesc =>
+      'Consumers using over 200 units per month pay the full commercial rate — which is significantly higher. Each additional slab of 100 units has a progressively higher rate.';
 
   @override
   String get tariffInfoFpaTitle => 'Fuel Price Adjustment (FPA)';
 
   @override
-  String get tariffInfoFpaDesc => 'Added monthly by your DISCO based on the cost of fuel used to generate electricity. It can be positive (adding to your bill) or negative (reducing it). Announced monthly.';
+  String get tariffInfoFpaDesc =>
+      'Added monthly by your DISCO based on the cost of fuel used to generate electricity. It can be positive (adding to your bill) or negative (reducing it). Announced monthly.';
 
   @override
   String get tariffInfoQtaTitle => 'Quarterly Tariff Adjustment (QTA)';
 
   @override
-  String get tariffInfoQtaDesc => 'A charge announced quarterly by NEPRA to adjust for changes in the cost of electricity generation.';
+  String get tariffInfoQtaDesc =>
+      'A charge announced quarterly by NEPRA to adjust for changes in the cost of electricity generation.';
 
   @override
   String get tariffInfoTaxTitle => 'GST & Other Taxes';
 
   @override
-  String get tariffInfoTaxDesc => '18% GST is applied on the energy charge. Other levies may also appear on your physical bill.';
+  String get tariffInfoTaxDesc =>
+      '18% GST is applied on the energy charge. Other levies may also appear on your physical bill.';
 
   @override
   String get tariffInfoFixedTitle => 'Fixed Monthly Charge';
 
   @override
-  String get tariffInfoFixedDesc => 'A fixed amount charged every month regardless of how much electricity you use.';
+  String get tariffInfoFixedDesc =>
+      'A fixed amount charged every month regardless of how much electricity you use.';
 
   @override
   String get exportTitle => 'Export Data';
@@ -554,7 +573,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exportExcel => 'Export as Excel';
 
   @override
-  String get exportComingSoon => 'Export feature coming soon in the next update.';
+  String get exportComingSoon =>
+      'Export feature coming soon in the next update.';
 
   @override
   String get aboutTitle => 'About & Help';
@@ -568,7 +588,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aboutHowToRead => 'How to Read Your Physical Meter';
 
   @override
-  String get aboutHowToReadDesc => 'Your electricity meter shows a 5 or 6 digit number. Write down the number shown (ignoring any digits after a decimal point). This is your current reading in kWh (units).';
+  String get aboutHowToReadDesc =>
+      'Your electricity meter shows a 5 or 6 digit number. Write down the number shown (ignoring any digits after a decimal point). This is your current reading in kWh (units).';
 
   @override
   String get aboutFaq => 'Frequently Asked Questions';
@@ -577,31 +598,36 @@ class AppLocalizationsEn extends AppLocalizations {
   String get faqQ1 => 'Why does my estimated bill differ from the actual bill?';
 
   @override
-  String get faqA1 => 'Your actual bill includes FPA, QTA, taxes, and other DISCO charges that vary monthly and cannot be predicted exactly. The app gives you the best estimate based on slab rates alone.';
+  String get faqA1 =>
+      'Your actual bill includes FPA, QTA, taxes, and other DISCO charges that vary monthly and cannot be predicted exactly. The app gives you the best estimate based on slab rates alone.';
 
   @override
   String get faqQ2 => 'What is Protected vs Non-Protected?';
 
   @override
-  String get faqA2 => 'If you use 200 units or fewer per month, you get subsidised Protected rates. Above 200 units, you pay the full Non-Protected commercial rate — which can be 2–3× higher for the same units.';
+  String get faqA2 =>
+      'If you use 200 units or fewer per month, you get subsidised Protected rates. Above 200 units, you pay the full Non-Protected commercial rate — which can be 2–3× higher for the same units.';
 
   @override
   String get faqQ3 => 'Can I track multiple meters?';
 
   @override
-  String get faqA3 => 'Yes. Add a meter for each connection — home, shop, office, or rental — from the Manage Meters screen.';
+  String get faqA3 =>
+      'Yes. Add a meter for each connection — home, shop, office, or rental — from the Manage Meters screen.';
 
   @override
   String get privacyTitle => 'Data & Privacy';
 
   @override
-  String get privacyDesc => 'Bijli Hisab stores your meter readings and bill estimates securely in Firebase Firestore under your account. No one else can access your data.';
+  String get privacyDesc =>
+      'Bijli Hisab stores your meter readings and bill estimates securely in Firebase Firestore under your account. No one else can access your data.';
 
   @override
   String get privacyWhatStored => 'What We Store';
 
   @override
-  String get privacyWhatStoredDesc => 'Meter names, readings, calculated bill estimates, and your app preferences. We do not store your actual bills or any payment information.';
+  String get privacyWhatStoredDesc =>
+      'Meter names, readings, calculated bill estimates, and your app preferences. We do not store your actual bills or any payment information.';
 
   @override
   String get privacyDeleteAccount => 'Delete My Account & Data';
@@ -610,7 +636,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get privacyDeleteConfirm => 'Delete Everything';
 
   @override
-  String get privacyDeleteWarning => 'This will permanently delete your account and all your meter history from our servers. This cannot be undone.';
+  String get privacyDeleteWarning =>
+      'This will permanently delete your account and all your meter history from our servers. This cannot be undone.';
 
   @override
   String get errorGeneric => 'Something went wrong. Please try again.';
@@ -619,22 +646,27 @@ class AppLocalizationsEn extends AppLocalizations {
   String get errorNoInternet => 'No internet connection';
 
   @override
-  String get errorNoInternetDesc => 'Bijli Hisab needs internet to load and save your latest Firestore data. Check your connection and try again.';
+  String get errorNoInternetDesc =>
+      'Bijli Hisab needs internet to load and save your latest Firestore data. Check your connection and try again.';
 
   @override
   String get errorInvalidReading => 'Please enter a valid reading number.';
 
   @override
-  String get errorReadingTooLow => 'Reading cannot be lower than the previous reading.';
+  String get errorReadingTooLow =>
+      'Reading cannot be lower than the previous reading.';
 
   @override
-  String get errorDuplicateReading => 'A reading for this date already exists. Do you want to overwrite it?';
+  String get errorDuplicateReading =>
+      'A reading for this date already exists. Do you want to overwrite it?';
 
   @override
-  String get errorAccountAlreadyLinked => 'This account is already linked to another Bijli Hisab profile. Please sign out and sign in with that account instead.';
+  String get errorAccountAlreadyLinked =>
+      'This account is already linked to another Bijli Hisab profile. Please sign out and sign in with that account instead.';
 
   @override
-  String get errorEmailInUse => 'This email is already registered. Please sign in instead.';
+  String get errorEmailInUse =>
+      'This email is already registered. Please sign in instead.';
 
   @override
   String get errorWeakPassword => 'Password must be at least 6 characters.';
@@ -668,5 +700,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get retry => 'Retry';
 
   @override
-  String get dashboardLoadErrorDesc => 'We could not load your dashboard right now. Please try again.';
+  String get dashboardLoadErrorDesc =>
+      'We could not load your dashboard right now. Please try again.';
 }

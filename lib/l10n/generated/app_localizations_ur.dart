@@ -81,13 +81,15 @@ class AppLocalizationsUr extends AppLocalizations {
   String get introTitle2 => 'محفوظ زون میں رہیں';
 
   @override
-  String get introSubtitle2 => 'دیکھیں کہ ٹیرف بڑھنے سے پہلے کتنے یونٹ باقی ہیں۔';
+  String get introSubtitle2 =>
+      'دیکھیں کہ ٹیرف بڑھنے سے پہلے کتنے یونٹ باقی ہیں۔';
 
   @override
   String get introTitle3 => 'ہر ماہ ٹریک کریں';
 
   @override
-  String get introSubtitle3 => 'استعمال کی تاریخ دیکھیں اور رجحانات کو پہچانیں۔';
+  String get introSubtitle3 =>
+      'استعمال کی تاریخ دیکھیں اور رجحانات کو پہچانیں۔';
 
   @override
   String get setupMetersTitle => 'آپ کے کتنے میٹر ہیں؟';
@@ -159,7 +161,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get firstReadingTitle => 'موجودہ ریڈنگ درج کریں';
 
   @override
-  String get firstReadingSubtitle => 'یہ وہ نمبر ہے جو ابھی آپ کے فزیکل میٹر پر دکھ رہا ہے۔';
+  String get firstReadingSubtitle =>
+      'یہ وہ نمبر ہے جو ابھی آپ کے فزیکل میٹر پر دکھ رہا ہے۔';
 
   @override
   String get currentReading => 'موجودہ ریڈنگ';
@@ -234,10 +237,12 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get disclaimer => 'یہ ایک اندازہ ہے۔ اصل بل FPA، ٹیکس اور DISCO چارجز کی وجہ سے مختلف ہو سکتا ہے۔';
+  String get disclaimer =>
+      'یہ ایک اندازہ ہے۔ اصل بل FPA، ٹیکس اور DISCO چارجز کی وجہ سے مختلف ہو سکتا ہے۔';
 
   @override
-  String get disclaimerUrdu => 'Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.';
+  String get disclaimerUrdu =>
+      'Yeh andaza hai. Asal bill FPA, taxes, aur DISCO charges ki wajah se mukhtalif ho sakta hai.';
 
   @override
   String get statusGreen => 'محفوظ';
@@ -458,7 +463,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get accountGuest => 'مہمان اکاؤنٹ';
 
   @override
-  String get accountGuestDesc => 'آپ کا ڈیٹا اس سیشن میں محفوظ ہے۔ سائن ان کریں تاکہ دوبارہ انسٹال پر بھی محفوظ رہے۔';
+  String get accountGuestDesc =>
+      'آپ کا ڈیٹا اس سیشن میں محفوظ ہے۔ سائن ان کریں تاکہ دوبارہ انسٹال پر بھی محفوظ رہے۔';
 
   @override
   String get accountLinked => 'اکاؤنٹ لنک شدہ';
@@ -476,7 +482,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get accountWhySignIn => 'سائن ان کیوں؟';
 
   @override
-  String get accountWhySignInDesc => 'سائن ان کرنے سے آپ کی ریڈنگ تاریخ مستقل اکاؤنٹ سے جڑ جاتی ہے۔ فون تبدیل ہو یا ایپ دوبارہ انسٹال ہو، ڈیٹا محفوظ رہتا ہے۔';
+  String get accountWhySignInDesc =>
+      'سائن ان کرنے سے آپ کی ریڈنگ تاریخ مستقل اکاؤنٹ سے جڑ جاتی ہے۔ فون تبدیل ہو یا ایپ دوبارہ انسٹال ہو، ڈیٹا محفوظ رہتا ہے۔';
 
   @override
   String get accountLinkSuccess => 'اکاؤنٹ محفوظ! آپ کا ڈیٹا اب محفوظ ہے۔';
@@ -497,7 +504,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get deleteMeterPermanent => 'مستقل حذف کریں';
 
   @override
-  String get deleteMeterWarning => 'اس سے یہ میٹر اور اس کی تمام تاریخ مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔';
+  String get deleteMeterWarning =>
+      'اس سے یہ میٹر اور اس کی تمام تاریخ مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔';
 
   @override
   String get tariffInfoTitle => 'بجلی کا بل سمجھیں';
@@ -506,43 +514,50 @@ class AppLocalizationsUr extends AppLocalizations {
   String get tariffInfoLifelineTitle => 'لائف لائن کیٹیگری';
 
   @override
-  String get tariffInfoLifelineDesc => 'جو صارفین ماہانہ ۱۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں سب سے کم سبسیڈی والی شرح ملتی ہے۔';
+  String get tariffInfoLifelineDesc =>
+      'جو صارفین ماہانہ ۱۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں سب سے کم سبسیڈی والی شرح ملتی ہے۔';
 
   @override
   String get tariffInfoProtectedTitle => 'پروٹیکٹڈ کیٹیگری';
 
   @override
-  String get tariffInfoProtectedDesc => 'جو صارفین ماہانہ ۲۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں محفوظ (سبسیڈی) شرحیں ملتی ہیں۔ ۲۰۰ سے زیادہ ہونے پر پورا بل غیر محفوظ شرح پر آتا ہے۔';
+  String get tariffInfoProtectedDesc =>
+      'جو صارفین ماہانہ ۲۰۰ یونٹ یا کم استعمال کرتے ہیں انہیں محفوظ (سبسیڈی) شرحیں ملتی ہیں۔ ۲۰۰ سے زیادہ ہونے پر پورا بل غیر محفوظ شرح پر آتا ہے۔';
 
   @override
   String get tariffInfoNonProtTitle => 'غیر محفوظ کیٹیگری';
 
   @override
-  String get tariffInfoNonProtDesc => 'جو صارفین ماہانہ ۲۰۰ سے زیادہ یونٹ استعمال کرتے ہیں وہ مکمل تجارتی شرح ادا کرتے ہیں — جو کافی زیادہ ہو سکتی ہے۔';
+  String get tariffInfoNonProtDesc =>
+      'جو صارفین ماہانہ ۲۰۰ سے زیادہ یونٹ استعمال کرتے ہیں وہ مکمل تجارتی شرح ادا کرتے ہیں — جو کافی زیادہ ہو سکتی ہے۔';
 
   @override
   String get tariffInfoFpaTitle => 'ایندھن قیمت ایڈجسٹمنٹ (FPA)';
 
   @override
-  String get tariffInfoFpaDesc => 'ہر ماہ آپ کا DISCO بجلی پیدا کرنے کے ایندھن کی لاگت کی بنیاد پر یہ رقم وصول کرتا ہے۔ ہر ماہ تبدیل ہو سکتی ہے۔';
+  String get tariffInfoFpaDesc =>
+      'ہر ماہ آپ کا DISCO بجلی پیدا کرنے کے ایندھن کی لاگت کی بنیاد پر یہ رقم وصول کرتا ہے۔ ہر ماہ تبدیل ہو سکتی ہے۔';
 
   @override
   String get tariffInfoQtaTitle => 'سہ ماہی ٹیرف ایڈجسٹمنٹ (QTA)';
 
   @override
-  String get tariffInfoQtaDesc => 'NEPRA ہر تین ماہ میں بجلی پیدا کرنے کی لاگت میں تبدیلی کے مطابق یہ ایڈجسٹمنٹ کرتا ہے۔';
+  String get tariffInfoQtaDesc =>
+      'NEPRA ہر تین ماہ میں بجلی پیدا کرنے کی لاگت میں تبدیلی کے مطابق یہ ایڈجسٹمنٹ کرتا ہے۔';
 
   @override
   String get tariffInfoTaxTitle => 'GST اور دیگر ٹیکس';
 
   @override
-  String get tariffInfoTaxDesc => 'توانائی چارج پر ۱۸ فیصد GST لگتا ہے۔ دیگر لیویز بھی اصل بل پر ہو سکتی ہیں۔';
+  String get tariffInfoTaxDesc =>
+      'توانائی چارج پر ۱۸ فیصد GST لگتا ہے۔ دیگر لیویز بھی اصل بل پر ہو سکتی ہیں۔';
 
   @override
   String get tariffInfoFixedTitle => 'ماہانہ مقررہ چارج';
 
   @override
-  String get tariffInfoFixedDesc => 'یہ رقم ہر ماہ وصول کی جاتی ہے چاہے بجلی کتنی بھی استعمال ہو۔';
+  String get tariffInfoFixedDesc =>
+      'یہ رقم ہر ماہ وصول کی جاتی ہے چاہے بجلی کتنی بھی استعمال ہو۔';
 
   @override
   String get exportTitle => 'ڈیٹا ایکسپورٹ';
@@ -568,7 +583,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get aboutHowToRead => 'فزیکل میٹر کیسے پڑھیں';
 
   @override
-  String get aboutHowToReadDesc => 'آپ کے بجلی کے میٹر پر ۵ یا ۶ ہندسوں کا نمبر دکھتا ہے۔ وہ نمبر لکھیں (اعشاریہ کے بعد والے ہندسے چھوڑ دیں)۔ یہ آپ کی موجودہ ریڈنگ kWh (یونٹ) میں ہے۔';
+  String get aboutHowToReadDesc =>
+      'آپ کے بجلی کے میٹر پر ۵ یا ۶ ہندسوں کا نمبر دکھتا ہے۔ وہ نمبر لکھیں (اعشاریہ کے بعد والے ہندسے چھوڑ دیں)۔ یہ آپ کی موجودہ ریڈنگ kWh (یونٹ) میں ہے۔';
 
   @override
   String get aboutFaq => 'اکثر پوچھے گئے سوالات';
@@ -577,31 +593,36 @@ class AppLocalizationsUr extends AppLocalizations {
   String get faqQ1 => 'میرا تخمینی بل اصل بل سے مختلف کیوں ہے؟';
 
   @override
-  String get faqA1 => 'اصل بل میں FPA، QTA، ٹیکس اور دیگر DISCO چارجز شامل ہوتے ہیں جو ہر ماہ مختلف ہوتے ہیں۔';
+  String get faqA1 =>
+      'اصل بل میں FPA، QTA، ٹیکس اور دیگر DISCO چارجز شامل ہوتے ہیں جو ہر ماہ مختلف ہوتے ہیں۔';
 
   @override
   String get faqQ2 => 'پروٹیکٹڈ اور غیر محفوظ میں فرق کیا ہے؟';
 
   @override
-  String get faqA2 => 'اگر آپ ماہانہ ۲۰۰ یونٹ یا کم استعمال کریں تو آپ سبسیڈی والی پروٹیکٹڈ شرحیں پاتے ہیں۔ ۲۰۰ سے اوپر جانے پر مکمل غیر محفوظ شرح لگتی ہے۔';
+  String get faqA2 =>
+      'اگر آپ ماہانہ ۲۰۰ یونٹ یا کم استعمال کریں تو آپ سبسیڈی والی پروٹیکٹڈ شرحیں پاتے ہیں۔ ۲۰۰ سے اوپر جانے پر مکمل غیر محفوظ شرح لگتی ہے۔';
 
   @override
   String get faqQ3 => 'کیا میں ایک سے زیادہ میٹر ٹریک کر سکتا ہوں؟';
 
   @override
-  String get faqA3 => 'جی ہاں۔ گھر، دکان، دفتر یا کرایے — ہر کنیکشن کے لیے الگ میٹر شامل کریں۔';
+  String get faqA3 =>
+      'جی ہاں۔ گھر، دکان، دفتر یا کرایے — ہر کنیکشن کے لیے الگ میٹر شامل کریں۔';
 
   @override
   String get privacyTitle => 'ڈیٹا اور پرائیویسی';
 
   @override
-  String get privacyDesc => 'بجلی حساب آپ کی میٹر ریڈنگز اور بل کا تخمینہ Firebase Firestore میں محفوظ رکھتا ہے۔ کوئی اور آپ کا ڈیٹا نہیں دیکھ سکتا۔';
+  String get privacyDesc =>
+      'بجلی حساب آپ کی میٹر ریڈنگز اور بل کا تخمینہ Firebase Firestore میں محفوظ رکھتا ہے۔ کوئی اور آپ کا ڈیٹا نہیں دیکھ سکتا۔';
 
   @override
   String get privacyWhatStored => 'ہم کیا محفوظ کرتے ہیں';
 
   @override
-  String get privacyWhatStoredDesc => 'میٹر کے نام، ریڈنگز، تخمینی بل اور ترجیحات۔ اصل بل یا ادائیگی کی معلومات محفوظ نہیں کی جاتیں۔';
+  String get privacyWhatStoredDesc =>
+      'میٹر کے نام، ریڈنگز، تخمینی بل اور ترجیحات۔ اصل بل یا ادائیگی کی معلومات محفوظ نہیں کی جاتیں۔';
 
   @override
   String get privacyDeleteAccount => 'میرا اکاؤنٹ اور ڈیٹا حذف کریں';
@@ -610,7 +631,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get privacyDeleteConfirm => 'سب کچھ حذف کریں';
 
   @override
-  String get privacyDeleteWarning => 'اس سے آپ کا اکاؤنٹ اور تمام میٹر تاریخ ہمارے سرورز سے مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔';
+  String get privacyDeleteWarning =>
+      'اس سے آپ کا اکاؤنٹ اور تمام میٹر تاریخ ہمارے سرورز سے مستقل طور پر حذف ہو جائے گی۔ یہ واپس نہیں ہو سکتا۔';
 
   @override
   String get errorGeneric => 'کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔';
@@ -619,7 +641,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get errorNoInternet => 'انٹرنیٹ کنیکشن نہیں';
 
   @override
-  String get errorNoInternetDesc => 'بجلی حساب کو آپ کا تازہ Firestore ڈیٹا لوڈ اور محفوظ کرنے کے لیے انٹرنیٹ چاہیے۔ کنیکشن چیک کر کے دوبارہ کوشش کریں۔';
+  String get errorNoInternetDesc =>
+      'بجلی حساب کو آپ کا تازہ Firestore ڈیٹا لوڈ اور محفوظ کرنے کے لیے انٹرنیٹ چاہیے۔ کنیکشن چیک کر کے دوبارہ کوشش کریں۔';
 
   @override
   String get errorInvalidReading => 'براہ کرم درست ریڈنگ نمبر درج کریں۔';
@@ -628,13 +651,16 @@ class AppLocalizationsUr extends AppLocalizations {
   String get errorReadingTooLow => 'ریڈنگ پچھلی ریڈنگ سے کم نہیں ہو سکتی۔';
 
   @override
-  String get errorDuplicateReading => 'اس تاریخ کی ریڈنگ پہلے سے موجود ہے۔ کیا آپ اسے تبدیل کرنا چاہتے ہیں؟';
+  String get errorDuplicateReading =>
+      'اس تاریخ کی ریڈنگ پہلے سے موجود ہے۔ کیا آپ اسے تبدیل کرنا چاہتے ہیں؟';
 
   @override
-  String get errorAccountAlreadyLinked => 'یہ اکاؤنٹ پہلے سے کسی اور بجلی حساب پروفائل سے جڑا ہوا ہے۔';
+  String get errorAccountAlreadyLinked =>
+      'یہ اکاؤنٹ پہلے سے کسی اور بجلی حساب پروفائل سے جڑا ہوا ہے۔';
 
   @override
-  String get errorEmailInUse => 'یہ ای میل پہلے سے رجسٹرڈ ہے۔ براہ کرم سائن ان کریں۔';
+  String get errorEmailInUse =>
+      'یہ ای میل پہلے سے رجسٹرڈ ہے۔ براہ کرم سائن ان کریں۔';
 
   @override
   String get errorWeakPassword => 'پاس ورڈ کم از کم ۶ حروف کا ہونا چاہیے۔';
@@ -668,5 +694,6 @@ class AppLocalizationsUr extends AppLocalizations {
   String get retry => 'دوبارہ کوشش کریں';
 
   @override
-  String get dashboardLoadErrorDesc => 'اس وقت ڈیش بورڈ لوڈ نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔';
+  String get dashboardLoadErrorDesc =>
+      'اس وقت ڈیش بورڈ لوڈ نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔';
 }

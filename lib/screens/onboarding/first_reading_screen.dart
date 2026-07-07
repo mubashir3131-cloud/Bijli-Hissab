@@ -7,6 +7,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import '../../providers/providers.dart';
+import '../../logic/calculation_engine.dart';
+import '../../models/bill_model.dart';
 import '../../models/reading_model.dart';
 import '../../services/meter_ocr_service.dart';
 import '../../theme/app_colors.dart';
@@ -195,16 +197,53 @@ class _FirstReadingScreenState extends ConsumerState<FirstReadingScreen> {
         ));
       }
 
+      final unitsConsumed = previous == null ? 0.0 : current - previous;
       final reading = ReadingModel(
         id: '',
         meterId: widget.meterId,
         readingValue: current,
         readingDate: _readingDate,
-        unitsConsumed: previous == null ? 0 : current - previous,
+        unitsConsumed: unitsConsumed,
         isManualEntry: true,
         createdAt: DateTime.now(),
       );
-      await readingRepo.addReading(reading);
+      final readingId = await readingRepo.addReading(reading);
+
+      if (meter != null) {
+        final tariff = ref.read(
+          tariffConfigProvider((meter.disco, meter.tariffCategory)),
+        );
+        final bill = calculateBill(
+          unitsConsumed: unitsConsumed,
+          tariffCategory: meter.tariffCategory,
+          slabs: tariff.slabs,
+          fixedCharge: tariff.fixedCharge,
+          gstPercent: AppConstants.defaultGstPercent,
+        );
+        await ref.read(billRepositoryProvider).saveBill(
+              BillModel(
+                id: '',
+                meterId: widget.meterId,
+                readingId: readingId,
+                unitsConsumed: unitsConsumed,
+                energyCharge: bill.energyCharge,
+                fixedCharge: bill.fixedCharge,
+                fpaAmount: 0,
+                qtaAmount: 0,
+                gstAmount: bill.gstAmount,
+                totalEstimatedBill: bill.totalEstimatedBill,
+                billingCycleStart: cycleStart,
+                billingCycleEnd: cycleStart.add(
+                  Duration(days: AppConstants.defaultBillingCycleDays),
+                ),
+                tierAtTimeOfBill: meter.tariffCategory,
+                discoAtTimeOfBill: meter.disco,
+                createdAt: DateTime.now(),
+                slabBreakdown:
+                    bill.slabItems.map((item) => item.toMap()).toList(),
+              ),
+            );
+      }
 
       // Mark onboarding complete.
       await ref

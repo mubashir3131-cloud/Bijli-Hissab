@@ -34,10 +34,22 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
   bool _saving = false;
 
   static const _meterTypes = [
-    _TypeOption(type: AppConstants.meterTypeHome, label: 'Home', icon: Icons.home_rounded),
-    _TypeOption(type: AppConstants.meterTypeShop, label: 'Shop', icon: Icons.store_rounded),
-    _TypeOption(type: AppConstants.meterTypeOffice, label: 'Office', icon: Icons.business_rounded),
-    _TypeOption(type: AppConstants.meterTypeCustom, label: 'Custom', icon: Icons.edit_rounded),
+    _TypeOption(
+        type: AppConstants.meterTypeHome,
+        label: 'Home',
+        icon: Icons.home_rounded),
+    _TypeOption(
+        type: AppConstants.meterTypeShop,
+        label: 'Shop',
+        icon: Icons.store_rounded),
+    _TypeOption(
+        type: AppConstants.meterTypeOffice,
+        label: 'Office',
+        icon: Icons.business_rounded),
+    _TypeOption(
+        type: AppConstants.meterTypeCustom,
+        label: 'Custom',
+        icon: Icons.edit_rounded),
   ];
 
   @override
@@ -68,8 +80,6 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
     ),
   ];
 
-
-
   String _meterTypeLabel(BuildContext context, String type, String fallback) {
     switch (type) {
       case AppConstants.meterTypeHome:
@@ -90,7 +100,8 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
       _type = type;
       if (type == AppConstants.meterTypeCustom) {
         _nameCtrl.clear();
-      } else if (_nameCtrl.text.trim().isEmpty || _nameCtrl.text.trim() == 'Home Meter') {
+      } else if (_nameCtrl.text.trim().isEmpty ||
+          _nameCtrl.text.trim() == 'Home Meter') {
         _nameCtrl.text = switch (type) {
           AppConstants.meterTypeShop => 'Shop Meter',
           AppConstants.meterTypeOffice => 'Office Meter',
@@ -99,7 +110,8 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
       }
     });
     if (type == AppConstants.meterTypeCustom) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _customFocus.requestFocus());
+      WidgetsBinding.instance
+          .addPostFrameCallback((_) => _customFocus.requestFocus());
     }
   }
 
@@ -157,10 +169,13 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return Scaffold(
-      backgroundColor: isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
+      backgroundColor:
+          isDark ? AppColors.backgroundDark : AppColors.backgroundLight,
       appBar: widget.isSetup
           ? null
-          : AppBar(title: Text(t(context, 'Add Meter', 'میٹر شامل کریں')), backgroundColor: Colors.transparent),
+          : AppBar(
+              title: Text(t(context, 'Add Meter', 'میٹر شامل کریں')),
+              backgroundColor: Colors.transparent),
       body: SafeArea(
         child: Form(
           key: _formKey,
@@ -173,36 +188,53 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                   AppSpacing.gapLg,
                   Text(t(context, 'Set Up Your Meter', 'اپنا میٹر سیٹ کریں'),
                       style: AppTextStyles.headlineLarge.copyWith(
-                          color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                          color: isDark
+                              ? AppColors.nearWhite
+                              : AppColors.nearBlack)),
                   AppSpacing.gapSm,
-                  Text(t(context, 'You can change these settings later.', 'آپ یہ سیٹنگز بعد میں تبدیل کر سکتے ہیں۔'),
-                      style: AppTextStyles.bodyMedium.copyWith(color: AppColors.midGray)),
+                  Text(
+                      t(context, 'You can change these settings later.',
+                          'آپ یہ سیٹنگز بعد میں تبدیل کر سکتے ہیں۔'),
+                      style: AppTextStyles.bodyMedium
+                          .copyWith(color: AppColors.midGray)),
                   AppSpacing.gapXl,
                 ],
 
                 // 1. Meter Name
-                Text(t(context, 'Meter Name', 'میٹر کا نام'), style: AppTextStyles.titleMedium.copyWith(
-                    color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                Text(t(context, 'Meter Name', 'میٹر کا نام'),
+                    style: AppTextStyles.titleMedium.copyWith(
+                        color: isDark
+                            ? AppColors.nearWhite
+                            : AppColors.nearBlack)),
                 AppSpacing.gapSm,
                 TextFormField(
                   controller: _nameCtrl,
                   validator: Validators.meterName,
-                  focusNode: _type == AppConstants.meterTypeCustom ? _customFocus : null,
-                  decoration: InputDecoration(hintText: t(context, 'e.g. Home, Shop, Office', 'مثلاً گھر، دکان، دفتر')),
+                  focusNode: _type == AppConstants.meterTypeCustom
+                      ? _customFocus
+                      : null,
+                  decoration: InputDecoration(
+                      hintText: t(context, 'e.g. Home, Shop, Office',
+                          'مثلاً گھر، دکان، دفتر')),
                 ),
                 AppSpacing.gapXl,
 
                 // 2. Type
-                Text(t(context, 'Meter Type', 'میٹر کی قسم'), style: AppTextStyles.titleMedium.copyWith(
-                    color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                Text(t(context, 'Meter Type', 'میٹر کی قسم'),
+                    style: AppTextStyles.titleMedium.copyWith(
+                        color: isDark
+                            ? AppColors.nearWhite
+                            : AppColors.nearBlack)),
                 AppSpacing.gapSm,
                 Wrap(
                   spacing: AppSpacing.sm,
                   children: _meterTypes.map((opt) {
                     final sel = _type == opt.type;
                     return ChoiceChip(
-                      label: Text(_meterTypeLabel(context, opt.type, opt.label)),
-                      avatar: Icon(opt.icon, size: 16,
+                      label:
+                          Text(_meterTypeLabel(context, opt.type, opt.label)),
+                      avatar: Icon(opt.icon,
+                          size: 16,
                           color: sel ? AppColors.nearBlack : AppColors.midGray),
                       selected: sel,
                       selectedColor: AppColors.accentLight,
@@ -213,24 +245,37 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                 AppSpacing.gapXl,
 
                 // 3. DISCO
-                Text(t(context, 'Select Your DISCO', 'اپنی بجلی کمپنی منتخب کریں'), style: AppTextStyles.titleMedium.copyWith(
-                    color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                Text(
+                    t(context, 'Select Your DISCO',
+                        'اپنی بجلی کمپنی منتخب کریں'),
+                    style: AppTextStyles.titleMedium.copyWith(
+                        color: isDark
+                            ? AppColors.nearWhite
+                            : AppColors.nearBlack)),
                 AppSpacing.gapSm,
                 DropdownButtonFormField<String>(
-                  value: _disco,
-                  decoration: const InputDecoration(hintText: 'Your electricity company'),
-                  items: AppConstants.discoList.map((d) =>
-                    DropdownMenuItem(value: d, child: Text(d))).toList(),
+                  initialValue: _disco,
+                  decoration: const InputDecoration(
+                      hintText: 'Your electricity company'),
+                  items: AppConstants.discoList
+                      .map((d) => DropdownMenuItem(value: d, child: Text(d)))
+                      .toList(),
                   onChanged: (v) => setState(() => _disco = v!),
                 ),
                 AppSpacing.gapXl,
 
                 // 4. Category
-                Text(t(context, 'Consumer Category', 'صارف کیٹیگری'), style: AppTextStyles.titleMedium.copyWith(
-                    color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                Text(t(context, 'Consumer Category', 'صارف کیٹیگری'),
+                    style: AppTextStyles.titleMedium.copyWith(
+                        color: isDark
+                            ? AppColors.nearWhite
+                            : AppColors.nearBlack)),
                 AppSpacing.gapXs,
-                Text(t(context, 'Not sure? Most city households are Protected.', 'اگر یقین نہیں تو زیادہ تر گھریلو صارفین Protected ہوتے ہیں۔'),
-                    style: AppTextStyles.bodySmall.copyWith(color: AppColors.midGray)),
+                Text(
+                    t(context, 'Not sure? Most city households are Protected.',
+                        'اگر یقین نہیں تو زیادہ تر گھریلو صارفین Protected ہوتے ہیں۔'),
+                    style: AppTextStyles.bodySmall
+                        .copyWith(color: AppColors.midGray)),
                 AppSpacing.gapSm,
                 ..._categories.map((cat) {
                   final sel = _category == cat.category;
@@ -242,12 +287,20 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                       padding: const EdgeInsets.all(AppSpacing.cardPadding),
                       decoration: BoxDecoration(
                         color: sel
-                            ? (isDark ? AppColors.accentDim : AppColors.accentLight)
-                            : (isDark ? AppColors.surfaceDark : AppColors.surfaceLight),
-                        borderRadius: BorderRadius.circular(AppSpacing.radiusMd),
+                            ? (isDark
+                                ? AppColors.accentDim
+                                : AppColors.accentLight)
+                            : (isDark
+                                ? AppColors.surfaceDark
+                                : AppColors.surfaceLight),
+                        borderRadius:
+                            BorderRadius.circular(AppSpacing.radiusMd),
                         border: Border.all(
-                          color: sel ? AppColors.accent
-                              : (isDark ? AppColors.borderDark : AppColors.borderLight),
+                          color: sel
+                              ? AppColors.accent
+                              : (isDark
+                                  ? AppColors.borderDark
+                                  : AppColors.borderLight),
                           width: sel ? 2 : 1,
                         ),
                       ),
@@ -265,10 +318,14 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                           Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(cat.label, style: AppTextStyles.titleMedium.copyWith(
-                                  color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                              Text(cat.label,
+                                  style: AppTextStyles.titleMedium.copyWith(
+                                      color: isDark
+                                          ? AppColors.nearWhite
+                                          : AppColors.nearBlack)),
                               Text(cat.desc,
-                                  style: AppTextStyles.bodySmall.copyWith(color: AppColors.midGray)),
+                                  style: AppTextStyles.bodySmall
+                                      .copyWith(color: AppColors.midGray)),
                             ],
                           ),
                           const Spacer(),
@@ -283,15 +340,22 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                 AppSpacing.gapXl,
 
                 // 5. Billing Cycle Day
-                Text(t(context, 'Billing Cycle Start Day', 'بلنگ سائیکل شروع ہونے کا دن'), style: AppTextStyles.titleMedium.copyWith(
-                    color: isDark ? AppColors.nearWhite : AppColors.nearBlack)),
+                Text(
+                    t(context, 'Billing Cycle Start Day',
+                        'بلنگ سائیکل شروع ہونے کا دن'),
+                    style: AppTextStyles.titleMedium.copyWith(
+                        color: isDark
+                            ? AppColors.nearWhite
+                            : AppColors.nearBlack)),
                 AppSpacing.gapSm,
                 Row(
                   children: [
                     IconButton(
                       icon: const Icon(Icons.remove_circle_outline),
                       color: AppColors.accent,
-                      onPressed: _cycleDay > 1 ? () => _setCycleDay(_cycleDay - 1) : null,
+                      onPressed: _cycleDay > 1
+                          ? () => _setCycleDay(_cycleDay - 1)
+                          : null,
                     ),
                     SizedBox(
                       width: 92,
@@ -299,7 +363,9 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                         controller: _cycleCtrl,
                         textAlign: TextAlign.center,
                         keyboardType: TextInputType.number,
-                        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                        inputFormatters: [
+                          FilteringTextInputFormatter.digitsOnly
+                        ],
                         decoration: const InputDecoration(counterText: ''),
                         maxLength: 2,
                         onChanged: _applyManualCycleDay,
@@ -308,13 +374,19 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                     IconButton(
                       icon: const Icon(Icons.add_circle_outline),
                       color: AppColors.accent,
-                      onPressed: _cycleDay < 28 ? () => _setCycleDay(_cycleDay + 1) : null,
+                      onPressed: _cycleDay < 28
+                          ? () => _setCycleDay(_cycleDay + 1)
+                          : null,
                     ),
                     AppSpacing.gapHMd,
                     Expanded(
                       child: Text(
-                        t(context, 'of each month. You can type this manually too.', 'ہر ماہ کی تاریخ۔ آپ اسے خود بھی لکھ سکتے ہیں۔'),
-                        style: AppTextStyles.bodyMedium.copyWith(color: AppColors.midGray),
+                        t(
+                            context,
+                            'of each month. You can type this manually too.',
+                            'ہر ماہ کی تاریخ۔ آپ اسے خود بھی لکھ سکتے ہیں۔'),
+                        style: AppTextStyles.bodyMedium
+                            .copyWith(color: AppColors.midGray),
                       ),
                     ),
                   ],
@@ -326,7 +398,10 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                   child: OutlinedButton.icon(
                     onPressed: () => context.push(Routes.testMeter),
                     icon: const Icon(Icons.science_rounded),
-                    label: Text(t(context, 'Test a previous bill without saving', 'محفوظ کیے بغیر پچھلا بل ٹیسٹ کریں')),
+                    label: Text(t(
+                        context,
+                        'Test a previous bill without saving',
+                        'محفوظ کیے بغیر پچھلا بل ٹیسٹ کریں')),
                   ),
                 ),
                 AppSpacing.gapMd,
@@ -337,9 +412,12 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
                     onPressed: _saving ? null : _save,
                     child: _saving
                         ? const SizedBox(
-                            height: 20, width: 20,
-                            child: CircularProgressIndicator(strokeWidth: 2,
-                                valueColor: AlwaysStoppedAnimation(AppColors.nearBlack)))
+                            height: 20,
+                            width: 20,
+                            child: CircularProgressIndicator(
+                                strokeWidth: 2,
+                                valueColor: AlwaysStoppedAnimation(
+                                    AppColors.nearBlack)))
                         : Text(t(context, 'Add Meter', 'میٹر شامل کریں')),
                   ),
                 ),
@@ -356,11 +434,16 @@ class _AddMeterScreenState extends ConsumerState<AddMeterScreen> {
 class _TypeOption {
   final String type, label;
   final IconData icon;
-  const _TypeOption({required this.type, required this.label, required this.icon});
+  const _TypeOption(
+      {required this.type, required this.label, required this.icon});
 }
 
 class _CatOption {
   final String category, label, desc;
   final Color dotColor;
-  const _CatOption({required this.category, required this.label, required this.desc, required this.dotColor});
+  const _CatOption(
+      {required this.category,
+      required this.label,
+      required this.desc,
+      required this.dotColor});
 }
